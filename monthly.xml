@@ -7,108 +7,108 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:06:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:26:26 +0000</lastBuildDate>
     <item>
       <title>obsidianmd/obsidian-skills (Shell)</title>
       <link>https://github.com/obsidianmd/obsidian-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 56,327 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,699 stars this month&lt;br&gt;&lt;br&gt;Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 56,427 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,699 stars this month&lt;br&gt;&lt;br&gt;Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>NVIDIA/auto-ontology (Python)</title>
       <link>https://github.com/NVIDIA/auto-ontology</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 19,277 | &lt;b&gt;周期涨幅&lt;/b&gt;: 15,591 stars this month&lt;br&gt;&lt;br&gt;Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 19,349 | &lt;b&gt;周期涨幅&lt;/b&gt;: 15,591 stars this month&lt;br&gt;&lt;br&gt;Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>ZhuLinsen/daily_stock_analysis (Python)</title>
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 76,076 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,748 stars this month&lt;br&gt;&lt;br&gt;LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 76,152 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,748 stars this month&lt;br&gt;&lt;br&gt;LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>google/elephant-goldfish-model (Python)</title>
       <link>https://github.com/google/elephant-goldfish-model</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 25,155 | &lt;b&gt;周期涨幅&lt;/b&gt;: 13,408 stars this month&lt;br&gt;&lt;br&gt;Open-source plugin for designing and reviewing software with agents</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 25,252 | &lt;b&gt;周期涨幅&lt;/b&gt;: 13,408 stars this month&lt;br&gt;&lt;br&gt;Open-source plugin for designing and reviewing software with agents</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>obra/superpowers (Shell)</title>
       <link>https://github.com/obra/superpowers</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 333,080 | &lt;b&gt;周期涨幅&lt;/b&gt;: 24,626 stars this month&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 333,274 | &lt;b&gt;周期涨幅&lt;/b&gt;: 24,626 stars this month&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>vercel-labs/agent-browser (Rust)</title>
       <link>https://github.com/vercel-labs/agent-browser</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 55,592 | &lt;b&gt;周期涨幅&lt;/b&gt;: 10,163 stars this month&lt;br&gt;&lt;br&gt;Browser automation CLI for AI agents</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 55,637 | &lt;b&gt;周期涨幅&lt;/b&gt;: 10,163 stars this month&lt;br&gt;&lt;br&gt;Browser automation CLI for AI agents</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>tradermonty/claude-trading-skills (Python)</title>
       <link>https://github.com/tradermonty/claude-trading-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,837 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,149 stars this month&lt;br&gt;&lt;br&gt;Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,900 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,149 stars this month&lt;br&gt;&lt;br&gt;Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>sherlock-project/sherlock (Python)</title>
       <link>https://github.com/sherlock-project/sherlock</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 121,218 | &lt;b&gt;周期涨幅&lt;/b&gt;: 25,867 stars this month&lt;br&gt;&lt;br&gt;Hunt down social media accounts by username across social networks</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 121,306 | &lt;b&gt;周期涨幅&lt;/b&gt;: 25,867 stars this month&lt;br&gt;&lt;br&gt;Hunt down social media accounts by username across social networks</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>milind-soni/OpenMausBot (TypeScript)</title>
       <link>https://github.com/milind-soni/OpenMausBot</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 30,752 | &lt;b&gt;周期涨幅&lt;/b&gt;: 18,877 stars this month&lt;br&gt;&lt;br&gt;Open-source Grok Bot alternative with a virtual machine that bots can use</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 30,821 | &lt;b&gt;周期涨幅&lt;/b&gt;: 18,877 stars this month&lt;br&gt;&lt;br&gt;Open-source Grok Bot alternative with a virtual machine that bots can use</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>kajisho5/ffmpeg-skill (Python)</title>
       <link>https://github.com/kajisho5/ffmpeg-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 14,396 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,734 stars this month&lt;br&gt;&lt;br&gt;Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 14,485 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,734 stars this month&lt;br&gt;&lt;br&gt;Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>pingdotgg/t3code (TypeScript)</title>
       <link>https://github.com/pingdotgg/t3code</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 89,913 | &lt;b&gt;周期涨幅&lt;/b&gt;: 44,283 stars this month&lt;br&gt;&lt;br&gt;The best way to control Claude Code, Codex and more from any computer or phone</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 90,216 | &lt;b&gt;周期涨幅&lt;/b&gt;: 44,283 stars this month&lt;br&gt;&lt;br&gt;The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>p-e-w/heretic (Python)</title>
       <link>https://github.com/p-e-w/heretic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 45,608 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,402 stars this month&lt;br&gt;&lt;br&gt;Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 45,686 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,402 stars this month&lt;br&gt;&lt;br&gt;Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>HKUDS/CLI-Anything (Python)</title>
       <link>https://github.com/HKUDS/CLI-Anything</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 71,167 | &lt;b&gt;周期涨幅&lt;/b&gt;: 12,922 stars this month&lt;br&gt;&lt;br&gt;"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 71,252 | &lt;b&gt;周期涨幅&lt;/b&gt;: 12,922 stars this month&lt;br&gt;&lt;br&gt;"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>mvanhorn/last30days-skill (Python)</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 80,900 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14,334 stars this month&lt;br&gt;&lt;br&gt;The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 81,038 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14,334 stars this month&lt;br&gt;&lt;br&gt;The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>anthropics/skills (Python)</title>
       <link>https://github.com/anthropics/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 204,578 | &lt;b&gt;周期涨幅&lt;/b&gt;: 17,628 stars this month&lt;br&gt;&lt;br&gt;Public repository for Agent Skills</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 204,733 | &lt;b&gt;周期涨幅&lt;/b&gt;: 17,628 stars this month&lt;br&gt;&lt;br&gt;Public repository for Agent Skills</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>google-labs-code/stitch-skills (TypeScript)</title>
       <link>https://github.com/google-labs-code/stitch-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 16,619 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,782 stars this month&lt;br&gt;&lt;br&gt;A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 16,697 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,782 stars this month&lt;br&gt;&lt;br&gt;A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
     <item>
       <title>backnotprop/plannotator (TypeScript)</title>
       <link>https://github.com/backnotprop/plannotator</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 16,553 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,704 stars this month&lt;br&gt;&lt;br&gt;The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.</description>
-      <pubDate>Sat, 05 Dec 2026 13:06:14 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 16,603 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,704 stars this month&lt;br&gt;&lt;br&gt;The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.</description>
+      <pubDate>Sat, 05 Dec 2026 21:26:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
