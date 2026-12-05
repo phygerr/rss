@@ -7,90 +7,90 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:24:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:46:29 +0000</lastBuildDate>
     <item>
       <title>cursor/plugins (TypeScript)</title>
       <link>https://github.com/cursor/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 21,639 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,666 stars this week&lt;br&gt;&lt;br&gt;Cursor plugin specification and official plugins</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 21,690 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,667 stars this week&lt;br&gt;&lt;br&gt;Cursor plugin specification and official plugins</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>yc-software/qm (TypeScript)</title>
       <link>https://github.com/yc-software/qm</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 16,258 | &lt;b&gt;周期涨幅&lt;/b&gt;: 436 stars this week&lt;br&gt;&lt;br&gt;Multiplayer agent harness for teams</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 16,284 | &lt;b&gt;周期涨幅&lt;/b&gt;: 440 stars this week&lt;br&gt;&lt;br&gt;Multiplayer agent harness for teams</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>toeverything/AFFiNE (TypeScript)</title>
       <link>https://github.com/toeverything/AFFiNE</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 82,386 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,284 stars this week&lt;br&gt;&lt;br&gt;There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 82,412 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,257 stars this week&lt;br&gt;&lt;br&gt;There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>stablyai/orca (TypeScript)</title>
       <link>https://github.com/stablyai/orca</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 156,374 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14,192 stars this week&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 156,686 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14,211 stars this week&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>google-labs-code/stitch-skills (TypeScript)</title>
       <link>https://github.com/google-labs-code/stitch-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 16,458 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,852 stars this week&lt;br&gt;&lt;br&gt;A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 16,511 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,963 stars this week&lt;br&gt;&lt;br&gt;A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>obra/superpowers (Shell)</title>
       <link>https://github.com/obra/superpowers</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 332,804 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,302 stars this week&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 332,885 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,175 stars this week&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>HKUDS/CLI-Anything (Python)</title>
       <link>https://github.com/HKUDS/CLI-Anything</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 70,960 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,253 stars this week&lt;br&gt;&lt;br&gt;"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 71,033 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,236 stars this week&lt;br&gt;&lt;br&gt;"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>cathrynlavery/diagram-design (HTML)</title>
       <link>https://github.com/cathrynlavery/diagram-design</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 79,157 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,878 stars this week&lt;br&gt;&lt;br&gt;Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 79,223 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,880 stars this week&lt;br&gt;&lt;br&gt;Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>VoltAgent/awesome-design-md (多语言 / 其它)</title>
       <link>https://github.com/VoltAgent/awesome-design-md</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: 多语言 / 其它 | &lt;b&gt;Star数&lt;/b&gt;: 133,284 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,096 stars this week&lt;br&gt;&lt;br&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: 多语言 / 其它 | &lt;b&gt;Star数&lt;/b&gt;: 133,581 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,289 stars this week&lt;br&gt;&lt;br&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>mvanhorn/last30days-skill (Python)</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 80,665 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,623 stars this week&lt;br&gt;&lt;br&gt;The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 80,734 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,550 stars this week&lt;br&gt;&lt;br&gt;The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>zhouxiaoka/autoclip (Python)</title>
       <link>https://github.com/zhouxiaoka/autoclip</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 22,061 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,778 stars this week&lt;br&gt;&lt;br&gt;AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 22,128 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,676 stars this week&lt;br&gt;&lt;br&gt;AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>elementalsouls/Claude-BugHunter (Python)</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 35,259 | &lt;b&gt;周期涨幅&lt;/b&gt;: 10,237 stars this week&lt;br&gt;&lt;br&gt;A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 35,354 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,864 stars this week&lt;br&gt;&lt;br&gt;A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>p-e-w/heretic (Python)</title>
       <link>https://github.com/p-e-w/heretic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 45,473 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,043 stars this week&lt;br&gt;&lt;br&gt;Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 45,529 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,050 stars this week&lt;br&gt;&lt;br&gt;Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
     <item>
       <title>anthropics/formal-math (Lean)</title>
       <link>https://github.com/anthropics/formal-math</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Lean | &lt;b&gt;Star数&lt;/b&gt;: 1,906 | &lt;b&gt;周期涨幅&lt;/b&gt;: 757 stars this week&lt;br&gt;&lt;br&gt;暂无描述</description>
-      <pubDate>Fri, 04 Dec 2026 22:24:32 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Lean | &lt;b&gt;Star数&lt;/b&gt;: 1,938 | &lt;b&gt;周期涨幅&lt;/b&gt;: 761 stars this week&lt;br&gt;&lt;br&gt;暂无描述</description>
+      <pubDate>Sat, 05 Dec 2026 03:46:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
