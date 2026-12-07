@@ -7,78 +7,102 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:00:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:57:56 +0000</lastBuildDate>
     <item>
       <title>BitterSecurity/Decepticon (Python)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,860 | &lt;b&gt;周期涨幅&lt;/b&gt;: 73 stars today&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 8,198 | &lt;b&gt;周期涨幅&lt;/b&gt;: 73 stars today&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>ArnasDon/wacrm (TypeScript)</title>
-      <link>https://github.com/ArnasDon/wacrm</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 3,601 | &lt;b&gt;周期涨幅&lt;/b&gt;: 357 stars today&lt;br&gt;&lt;br&gt;Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <title>tt-a1i/archify (JavaScript)</title>
+      <link>https://github.com/tt-a1i/archify</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 104,854 | &lt;b&gt;周期涨幅&lt;/b&gt;: 713 stars today&lt;br&gt;&lt;br&gt;Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>thesysdev/openui (TypeScript)</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 19,378 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,056 stars today&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>unslothai/unsloth (Python)</title>
-      <link>https://github.com/unslothai/unsloth</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 81,685 | &lt;b&gt;周期涨幅&lt;/b&gt;: 476 stars today&lt;br&gt;&lt;br&gt;Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>RinDig/icm-architect (Python)</title>
-      <link>https://github.com/RinDig/icm-architect</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,368 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,723 stars today&lt;br&gt;&lt;br&gt;Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <title>avelino/awesome-go (Go)</title>
+      <link>https://github.com/avelino/awesome-go</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 198,012 | &lt;b&gt;周期涨幅&lt;/b&gt;: 210 stars today&lt;br&gt;&lt;br&gt;A curated list of awesome Go frameworks, libraries and software</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
     <item>
       <title>ChromeDevTools/chrome-devtools-mcp (TypeScript)</title>
       <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 61,372 | &lt;b&gt;周期涨幅&lt;/b&gt;: 405 stars today&lt;br&gt;&lt;br&gt;Chrome DevTools for coding agents</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 61,592 | &lt;b&gt;周期涨幅&lt;/b&gt;: 432 stars today&lt;br&gt;&lt;br&gt;Chrome DevTools for coding agents</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>Infisical/infisical (TypeScript)</title>
-      <link>https://github.com/Infisical/infisical</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 32,613 | &lt;b&gt;周期涨幅&lt;/b&gt;: 702 stars today&lt;br&gt;&lt;br&gt;Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <title>jackwener/OpenCLI (JavaScript)</title>
+      <link>https://github.com/jackwener/OpenCLI</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 31,952 | &lt;b&gt;周期涨幅&lt;/b&gt;: 138 stars today&lt;br&gt;&lt;br&gt;Make Any Website into CLI &amp; Use your logged-in browser by AI agent.</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>jesdga95/basalt (C++)</title>
-      <link>https://github.com/jesdga95/basalt</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 3,453 | &lt;b&gt;周期涨幅&lt;/b&gt;: 304 stars today&lt;br&gt;&lt;br&gt;Local inference engine optimized for NVIDIA Blackwell</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <title>flectar/mail (Rust)</title>
+      <link>https://github.com/flectar/mail</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 2,534 | &lt;b&gt;周期涨幅&lt;/b&gt;: 268 stars today&lt;br&gt;&lt;br&gt;Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>lukasz-madon/awesome-remote-job (多语言 / 其它)</title>
+      <link>https://github.com/lukasz-madon/awesome-remote-job</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: 多语言 / 其它 | &lt;b&gt;Star数&lt;/b&gt;: 53,435 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,076 stars today&lt;br&gt;&lt;br&gt;A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
     <item>
       <title>jundot/omlx (Python)</title>
       <link>https://github.com/jundot/omlx</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 24,772 | &lt;b&gt;周期涨幅&lt;/b&gt;: 306 stars today&lt;br&gt;&lt;br&gt;LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 24,910 | &lt;b&gt;周期涨幅&lt;/b&gt;: 305 stars today&lt;br&gt;&lt;br&gt;LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>andrewyng/openworker (Python)</title>
-      <link>https://github.com/andrewyng/openworker</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 21,408 | &lt;b&gt;周期涨幅&lt;/b&gt;: 427 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <title>unslothai/unsloth (Python)</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 81,895 | &lt;b&gt;周期涨幅&lt;/b&gt;: 483 stars today&lt;br&gt;&lt;br&gt;Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>magnitudedev/magnitude (Rust)</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 10,975 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,026 stars today&lt;br&gt;&lt;br&gt;Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>jesdga95/basalt (C++)</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 3,760 | &lt;b&gt;周期涨幅&lt;/b&gt;: 304 stars today&lt;br&gt;&lt;br&gt;Local inference engine optimized for NVIDIA Blackwell</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Infisical/infisical (TypeScript)</title>
+      <link>https://github.com/Infisical/infisical</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 32,840 | &lt;b&gt;周期涨幅&lt;/b&gt;: 582 stars today&lt;br&gt;&lt;br&gt;Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>thesysdev/openui (TypeScript)</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 20,003 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,306 stars today&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
     <item>
       <title>bitcoin/bitcoin (C++)</title>
       <link>https://github.com/bitcoin/bitcoin</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 91,721 | &lt;b&gt;周期涨幅&lt;/b&gt;: 276 stars today&lt;br&gt;&lt;br&gt;Bitcoin Core integration/staging tree</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 91,961 | &lt;b&gt;周期涨幅&lt;/b&gt;: 573 stars today&lt;br&gt;&lt;br&gt;Bitcoin Core integration/staging tree</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
     <item>
       <title>Niko1221/Strata (C++)</title>
       <link>https://github.com/Niko1221/Strata</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 54,041 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,170 stars today&lt;br&gt;&lt;br&gt;Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:26 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 55,415 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,847 stars today&lt;br&gt;&lt;br&gt;Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>RinDig/icm-architect (Python)</title>
+      <link>https://github.com/RinDig/icm-architect</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,895 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,292 stars today&lt;br&gt;&lt;br&gt;Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</description>
+      <pubDate>Mon, 07 Dec 2026 11:57:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
