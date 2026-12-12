@@ -7,78 +7,96 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:23:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:48:54 +0000</lastBuildDate>
     <item>
-      <title>PurpleDoubleD/locally-uncensored (TypeScript)</title>
-      <link>https://github.com/PurpleDoubleD/locally-uncensored</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 7,714 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,102 stars today&lt;br&gt;&lt;br&gt;The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>elastic/elasticsearch (Java)</title>
-      <link>https://github.com/elastic/elasticsearch</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Java | &lt;b&gt;Star数&lt;/b&gt;: 79,476 | &lt;b&gt;周期涨幅&lt;/b&gt;: 238 stars today&lt;br&gt;&lt;br&gt;Free and Open Source, Distributed, RESTful Search Engine</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>MiniMax-AI/minimax-code (TypeScript)</title>
-      <link>https://github.com/MiniMax-AI/minimax-code</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 3,143 | &lt;b&gt;周期涨幅&lt;/b&gt;: 201 stars today&lt;br&gt;&lt;br&gt;MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>koala73/worldmonitor (TypeScript)</title>
-      <link>https://github.com/koala73/worldmonitor</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 92,525 | &lt;b&gt;周期涨幅&lt;/b&gt;: 239 stars today&lt;br&gt;&lt;br&gt;Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
+      <title>xtool-org/xtool (Swift)</title>
+      <link>https://github.com/xtool-org/xtool</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Swift | &lt;b&gt;Star数&lt;/b&gt;: 17,500 | &lt;b&gt;周期涨幅&lt;/b&gt;: 530 stars today&lt;br&gt;&lt;br&gt;Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
     </item>
     <item>
       <title>zed-industries/gpui (Rust)</title>
       <link>https://github.com/zed-industries/gpui</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 4,910 | &lt;b&gt;周期涨幅&lt;/b&gt;: 948 stars today&lt;br&gt;&lt;br&gt;A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 5,429 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,080 stars today&lt;br&gt;&lt;br&gt;A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
     </item>
     <item>
       <title>XiaomingX/ai-money-maker-handbook (CSS)</title>
       <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: CSS | &lt;b&gt;Star数&lt;/b&gt;: 11,574 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,184 stars today&lt;br&gt;&lt;br&gt;ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: CSS | &lt;b&gt;Star数&lt;/b&gt;: 12,149 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,312 stars today&lt;br&gt;&lt;br&gt;ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
     </item>
     <item>
-      <title>hindsightai/hindsight (Python)</title>
-      <link>https://github.com/hindsightai/hindsight</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 69,988 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,235 stars today&lt;br&gt;&lt;br&gt;Hindsight: Agent Memory That Learns</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
+      <title>PathOfBuildingCommunity/PathOfBuilding-PoE2 (Lua)</title>
+      <link>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Lua | &lt;b&gt;Star数&lt;/b&gt;: 2,102 | &lt;b&gt;周期涨幅&lt;/b&gt;: 17 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
     </item>
     <item>
-      <title>NousResearch/hermes-agent (Python)</title>
-      <link>https://github.com/NousResearch/hermes-agent</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 270,459 | &lt;b&gt;周期涨幅&lt;/b&gt;: 384 stars today&lt;br&gt;&lt;br&gt;The agent that grows with you</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
+      <title>weave-os/router (Go)</title>
+      <link>https://github.com/weave-os/router</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 6,037 | &lt;b&gt;周期涨幅&lt;/b&gt;: 33 stars today&lt;br&gt;&lt;br&gt;Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>DietrichGebert/ponytail (JavaScript)</title>
+      <link>https://github.com/DietrichGebert/ponytail</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 209,443 | &lt;b&gt;周期涨幅&lt;/b&gt;: 643 stars today&lt;br&gt;&lt;br&gt;Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>MervinPraison/PraisonAI (Python)</title>
+      <link>https://github.com/MervinPraison/PraisonAI</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 10,049 | &lt;b&gt;周期涨幅&lt;/b&gt;: 24 stars today&lt;br&gt;&lt;br&gt;Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>MiniMax-AI/minimax-code (TypeScript)</title>
+      <link>https://github.com/MiniMax-AI/minimax-code</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 3,341 | &lt;b&gt;周期涨幅&lt;/b&gt;: 413 stars today&lt;br&gt;&lt;br&gt;MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
     </item>
     <item>
       <title>forcedotcom/sf-skills (Python)</title>
       <link>https://github.com/forcedotcom/sf-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 1,418 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6 stars today&lt;br&gt;&lt;br&gt;Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 1,517 | &lt;b&gt;周期涨幅&lt;/b&gt;: 213 stars today&lt;br&gt;&lt;br&gt;Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
     </item>
     <item>
-      <title>mksglu/context-mode (JavaScript)</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 36,027 | &lt;b&gt;周期涨幅&lt;/b&gt;: 438 stars today&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
+      <title>hindsightai/hindsight (Python)</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 70,842 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,279 stars today&lt;br&gt;&lt;br&gt;Hindsight: Agent Memory That Learns</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
     </item>
     <item>
-      <title>magnitudedev/magnitude (Rust)</title>
-      <link>https://github.com/magnitudedev/magnitude</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 16,937 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,741 stars today&lt;br&gt;&lt;br&gt;Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
+      <title>KKKKhazix/khazix-skills (Python)</title>
+      <link>https://github.com/KKKKhazix/khazix-skills</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 23,471 | &lt;b&gt;周期涨幅&lt;/b&gt;: 178 stars today&lt;br&gt;&lt;br&gt;数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>koala73/worldmonitor (TypeScript)</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 92,961 | &lt;b&gt;周期涨幅&lt;/b&gt;: 675 stars today&lt;br&gt;&lt;br&gt;Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
     </item>
     <item>
       <title>langbot-app/LangBot (Python)</title>
       <link>https://github.com/langbot-app/LangBot</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 22,393 | &lt;b&gt;周期涨幅&lt;/b&gt;: 832 stars today&lt;br&gt;&lt;br&gt;AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
-      <pubDate>Fri, 11 Dec 2026 08:23:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 23,083 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,556 stars today&lt;br&gt;&lt;br&gt;AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>cloudflare/security-audit-skill (JavaScript)</title>
+      <link>https://github.com/cloudflare/security-audit-skill</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 85,278 | &lt;b&gt;周期涨幅&lt;/b&gt;: 462 stars today&lt;br&gt;&lt;br&gt;A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>mksglu/context-mode (JavaScript)</title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 36,872 | &lt;b&gt;周期涨幅&lt;/b&gt;: 468 stars today&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
+      <pubDate>Sat, 12 Dec 2026 01:48:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
