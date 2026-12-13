@@ -7,108 +7,120 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:47:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:42:27 +0000</lastBuildDate>
     <item>
-      <title>ArnasDon/wacrm (TypeScript)</title>
-      <link>https://github.com/ArnasDon/wacrm</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 4,614 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,389 stars this week&lt;br&gt;&lt;br&gt;Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>koala73/worldmonitor (TypeScript)</title>
-      <link>https://github.com/koala73/worldmonitor</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 93,670 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,817 stars this week&lt;br&gt;&lt;br&gt;Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>bitcoin/bitcoin (C++)</title>
-      <link>https://github.com/bitcoin/bitcoin</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 92,403 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,291 stars this week&lt;br&gt;&lt;br&gt;Bitcoin Core integration/staging tree</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>unslothai/unsloth (Python)</title>
-      <link>https://github.com/unslothai/unsloth</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 83,720 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,659 stars this week&lt;br&gt;&lt;br&gt;Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>PurpleDoubleD/locally-uncensored (TypeScript)</title>
-      <link>https://github.com/PurpleDoubleD/locally-uncensored</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 8,250 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,177 stars this week&lt;br&gt;&lt;br&gt;The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>VoltAgent/awesome-design-md (多语言 / 其它)</title>
-      <link>https://github.com/VoltAgent/awesome-design-md</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: 多语言 / 其它 | &lt;b&gt;Star数&lt;/b&gt;: 139,791 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,515 stars this week&lt;br&gt;&lt;br&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <title>tt-a1i/archify (JavaScript)</title>
+      <link>https://github.com/tt-a1i/archify</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 109,612 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,224 stars this week&lt;br&gt;&lt;br&gt;Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
       <title>jundot/omlx (Python)</title>
       <link>https://github.com/jundot/omlx</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 25,605 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,245 stars this week&lt;br&gt;&lt;br&gt;LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 25,663 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,245 stars this week&lt;br&gt;&lt;br&gt;LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
-      <title>mksglu/context-mode (JavaScript)</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 38,119 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,655 stars this week&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <title>hindsightai/hindsight (Python)</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 72,548 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,402 stars this week&lt;br&gt;&lt;br&gt;Hindsight: Agent Memory That Learns</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
-      <title>stablyai/orca (TypeScript)</title>
-      <link>https://github.com/stablyai/orca</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 178,236 | &lt;b&gt;周期涨幅&lt;/b&gt;: 19,818 stars this week&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <title>VoltAgent/awesome-design-md (多语言 / 其它)</title>
+      <link>https://github.com/VoltAgent/awesome-design-md</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: 多语言 / 其它 | &lt;b&gt;Star数&lt;/b&gt;: 140,111 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,515 stars this week&lt;br&gt;&lt;br&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>jackwener/OpenCLI (JavaScript)</title>
+      <link>https://github.com/jackwener/OpenCLI</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 33,319 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,509 stars this week&lt;br&gt;&lt;br&gt;Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>unslothai/unsloth (Python)</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 83,842 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,659 stars this week&lt;br&gt;&lt;br&gt;Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
       <title>Infisical/infisical (TypeScript)</title>
       <link>https://github.com/Infisical/infisical</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 33,928 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,254 stars this week&lt;br&gt;&lt;br&gt;Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 34,010 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,254 stars this week&lt;br&gt;&lt;br&gt;Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>PurpleDoubleD/locally-uncensored (TypeScript)</title>
+      <link>https://github.com/PurpleDoubleD/locally-uncensored</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 8,527 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,177 stars this week&lt;br&gt;&lt;br&gt;The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
       <title>andrewyng/openworker (Python)</title>
       <link>https://github.com/andrewyng/openworker</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 23,369 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,656 stars this week&lt;br&gt;&lt;br&gt;暂无描述</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 23,462 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,656 stars this week&lt;br&gt;&lt;br&gt;暂无描述</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>stablyai/orca (TypeScript)</title>
+      <link>https://github.com/stablyai/orca</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 179,536 | &lt;b&gt;周期涨幅&lt;/b&gt;: 19,818 stars this week&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>koala73/worldmonitor (TypeScript)</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 94,108 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,817 stars this week&lt;br&gt;&lt;br&gt;Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
       <title>Niko1221/Strata (C++)</title>
       <link>https://github.com/Niko1221/Strata</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 61,818 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,798 stars this week&lt;br&gt;&lt;br&gt;Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 62,498 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,798 stars this week&lt;br&gt;&lt;br&gt;Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
       <title>thesysdev/openui (TypeScript)</title>
       <link>https://github.com/thesysdev/openui</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 23,206 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,302 stars this week&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>langbot-app/LangBot (Python)</title>
-      <link>https://github.com/langbot-app/LangBot</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 24,097 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,248 stars this week&lt;br&gt;&lt;br&gt;AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 23,382 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,302 stars this week&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
       <title>BitterSecurity/Decepticon (Python)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,330 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,784 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,669 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,784 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
       <title>jesdga95/basalt (C++)</title>
       <link>https://github.com/jesdga95/basalt</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 6,524 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,362 stars this week&lt;br&gt;&lt;br&gt;Local inference engine optimized for NVIDIA Blackwell</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 6,761 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,362 stars this week&lt;br&gt;&lt;br&gt;Local inference engine optimized for NVIDIA Blackwell</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>mksglu/context-mode (JavaScript)</title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 38,966 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,655 stars this week&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>langbot-app/LangBot (Python)</title>
+      <link>https://github.com/langbot-app/LangBot</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 24,400 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,248 stars this week&lt;br&gt;&lt;br&gt;AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>RinDig/icm-architect (Python)</title>
+      <link>https://github.com/RinDig/icm-architect</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,967 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,557 stars this week&lt;br&gt;&lt;br&gt;Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
     <item>
       <title>magnitudedev/magnitude (Rust)</title>
       <link>https://github.com/magnitudedev/magnitude</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 18,541 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,325 stars this week&lt;br&gt;&lt;br&gt;Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
-      <pubDate>Sun, 13 Dec 2026 06:47:53 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 18,978 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,325 stars this week&lt;br&gt;&lt;br&gt;Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
+      <pubDate>Sun, 13 Dec 2026 22:42:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
