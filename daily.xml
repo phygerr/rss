@@ -7,72 +7,78 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:52:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:12:06 +0000</lastBuildDate>
     <item>
-      <title>openai/plugins (JavaScript)</title>
-      <link>https://github.com/openai/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 9,296 | &lt;b&gt;周期涨幅&lt;/b&gt;: 106 stars today&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
+      <title>gofiber/fiber (Go)</title>
+      <link>https://github.com/gofiber/fiber</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 40,544 | &lt;b&gt;周期涨幅&lt;/b&gt;: 27 stars today&lt;br&gt;&lt;br&gt;⚡️ Express inspired web framework written in Go</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
     </item>
     <item>
-      <title>danieldaeschle/rusty-teams (Rust)</title>
-      <link>https://github.com/danieldaeschle/rusty-teams</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 1,962 | &lt;b&gt;周期涨幅&lt;/b&gt;: 621 stars today&lt;br&gt;&lt;br&gt;A fast, native Microsoft Teams chat client.</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
+      <title>aquasecurity/trivy (Go)</title>
+      <link>https://github.com/aquasecurity/trivy</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 40,349 | &lt;b&gt;周期涨幅&lt;/b&gt;: 77 stars today&lt;br&gt;&lt;br&gt;Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
     </item>
     <item>
-      <title>mattpocock/skills (Shell)</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 348,469 | &lt;b&gt;周期涨幅&lt;/b&gt;: 953 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
+      <title>vllm-project/vllm-ascend (Python)</title>
+      <link>https://github.com/vllm-project/vllm-ascend</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 3,317 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6 stars today&lt;br&gt;&lt;br&gt;Community maintained hardware plugin for vLLM on Huawei Ascend</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
     </item>
     <item>
-      <title>shiyu-coder/Kronos (Python)</title>
-      <link>https://github.com/shiyu-coder/Kronos</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 49,501 | &lt;b&gt;周期涨幅&lt;/b&gt;: 76 stars today&lt;br&gt;&lt;br&gt;Kronos: A Foundation Model for the Language of Financial Markets</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>mksglu/context-mode (JavaScript)</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 41,310 | &lt;b&gt;周期涨幅&lt;/b&gt;: 968 stars today&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>obra/superpowers (Shell)</title>
-      <link>https://github.com/obra/superpowers</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 338,620 | &lt;b&gt;周期涨幅&lt;/b&gt;: 588 stars today&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>twobirdsfly/Hentai-Park (TypeScript)</title>
-      <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 17,598 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,654 stars today&lt;br&gt;&lt;br&gt;跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
+      <title>jamwithai/production-agentic-rag-course (Python)</title>
+      <link>https://github.com/jamwithai/production-agentic-rag-course</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 10,746 | &lt;b&gt;周期涨幅&lt;/b&gt;: 170 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
     </item>
     <item>
       <title>horizon-rust/horizon (Rust)</title>
       <link>https://github.com/horizon-rust/horizon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 14,116 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,216 stars today&lt;br&gt;&lt;br&gt;Minecraft 26.3 rewritten in Rust.</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 14,587 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,040 stars today&lt;br&gt;&lt;br&gt;Minecraft 26.3 rewritten in Rust.</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
     </item>
     <item>
-      <title>NousResearch/hermes-agent (Python)</title>
-      <link>https://github.com/NousResearch/hermes-agent</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 273,101 | &lt;b&gt;周期涨幅&lt;/b&gt;: 672 stars today&lt;br&gt;&lt;br&gt;The agent that grows with you</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>heygen-com/hyperframes (TypeScript)</title>
-      <link>https://github.com/heygen-com/hyperframes</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 107,026 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,193 stars today&lt;br&gt;&lt;br&gt;Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
+      <title>Zaneris/passenger (C#)</title>
+      <link>https://github.com/Zaneris/passenger</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C# | &lt;b&gt;Star数&lt;/b&gt;: 1,735 | &lt;b&gt;周期涨幅&lt;/b&gt;: 521 stars today&lt;br&gt;&lt;br&gt;An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
     </item>
     <item>
       <title>BitterSecurity/Decepticon (Python)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 16,379 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,685 stars today&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Wed, 16 Dec 2026 03:52:40 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 17,373 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,615 stars today&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>mattpocock/skills (Shell)</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 349,199 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,313 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>shanraisshan/claude-code-best-practice (HTML)</title>
+      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 70,866 | &lt;b&gt;周期涨幅&lt;/b&gt;: 160 stars today&lt;br&gt;&lt;br&gt;from vibe coding to agentic engineering - practice makes claude perfect</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>heygen-com/hyperframes (TypeScript)</title>
+      <link>https://github.com/heygen-com/hyperframes</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 108,040 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,126 stars today&lt;br&gt;&lt;br&gt;Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>danieldaeschle/rusty-teams (Rust)</title>
+      <link>https://github.com/danieldaeschle/rusty-teams</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 2,356 | &lt;b&gt;周期涨幅&lt;/b&gt;: 830 stars today&lt;br&gt;&lt;br&gt;A fast, native Microsoft Teams chat client.</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>openai/plugins (JavaScript)</title>
+      <link>https://github.com/openai/plugins</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 9,656 | &lt;b&gt;周期涨幅&lt;/b&gt;: 621 stars today&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
+      <pubDate>Wed, 16 Dec 2026 15:12:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
