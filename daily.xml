@@ -7,72 +7,72 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:59:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:25:46 +0000</lastBuildDate>
     <item>
       <title>obra/superpowers (Shell)</title>
       <link>https://github.com/obra/superpowers</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 339,726 | &lt;b&gt;周期涨幅&lt;/b&gt;: 576 stars today&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 339,777 | &lt;b&gt;周期涨幅&lt;/b&gt;: 571 stars today&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>BitterSecurity/Decepticon (Python)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 19,036 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,432 stars today&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 19,167 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,419 stars today&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>Zaneris/passenger (C#)</title>
       <link>https://github.com/Zaneris/passenger</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C# | &lt;b&gt;Star数&lt;/b&gt;: 2,137 | &lt;b&gt;周期涨幅&lt;/b&gt;: 388 stars today&lt;br&gt;&lt;br&gt;A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C# | &lt;b&gt;Star数&lt;/b&gt;: 2,152 | &lt;b&gt;周期涨幅&lt;/b&gt;: 386 stars today&lt;br&gt;&lt;br&gt;A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>aquasecurity/trivy (Go)</title>
       <link>https://github.com/aquasecurity/trivy</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 40,775 | &lt;b&gt;周期涨幅&lt;/b&gt;: 366 stars today&lt;br&gt;&lt;br&gt;Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 40,805 | &lt;b&gt;周期涨幅&lt;/b&gt;: 369 stars today&lt;br&gt;&lt;br&gt;Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>commaai/openpilot (Python)</title>
       <link>https://github.com/commaai/openpilot</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 65,226 | &lt;b&gt;周期涨幅&lt;/b&gt;: 264 stars today&lt;br&gt;&lt;br&gt;openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 65,315 | &lt;b&gt;周期涨幅&lt;/b&gt;: 218 stars today&lt;br&gt;&lt;br&gt;openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>gofiber/fiber (Go)</title>
       <link>https://github.com/gofiber/fiber</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 40,934 | &lt;b&gt;周期涨幅&lt;/b&gt;: 388 stars today&lt;br&gt;&lt;br&gt;⚡️ Express inspired web framework written in Go</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 40,969 | &lt;b&gt;周期涨幅&lt;/b&gt;: 385 stars today&lt;br&gt;&lt;br&gt;⚡️ Express inspired web framework written in Go</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>danieldaeschle/rusty-teams (Rust)</title>
       <link>https://github.com/danieldaeschle/rusty-teams</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 3,019 | &lt;b&gt;周期涨幅&lt;/b&gt;: 669 stars today&lt;br&gt;&lt;br&gt;A fast, native Microsoft Teams chat client.</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 3,056 | &lt;b&gt;周期涨幅&lt;/b&gt;: 670 stars today&lt;br&gt;&lt;br&gt;A fast, native Microsoft Teams chat client.</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>google-gemini/gemini-skills (Python)</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 5,883 | &lt;b&gt;周期涨幅&lt;/b&gt;: 242 stars today&lt;br&gt;&lt;br&gt;Skills for the Gemini API, SDK and model/agent interactions</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 5,942 | &lt;b&gt;周期涨幅&lt;/b&gt;: 265 stars today&lt;br&gt;&lt;br&gt;Skills for the Gemini API, SDK and model/agent interactions</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>shanraisshan/claude-code-best-practice (HTML)</title>
       <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 72,367 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,270 stars today&lt;br&gt;&lt;br&gt;from vibe coding to agentic engineering - practice makes claude perfect</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 72,494 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,265 stars today&lt;br&gt;&lt;br&gt;from vibe coding to agentic engineering - practice makes claude perfect</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>mattpocock/skills (Shell)</title>
       <link>https://github.com/mattpocock/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 350,723 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,341 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 350,834 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,347 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
     <item>
       <title>openai/plugins (JavaScript)</title>
       <link>https://github.com/openai/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 11,114 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,238 stars today&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
-      <pubDate>Thu, 17 Dec 2026 20:59:45 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 11,226 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,248 stars today&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
