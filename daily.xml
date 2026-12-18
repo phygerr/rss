@@ -7,84 +7,84 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:49:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:43:59 +0000</lastBuildDate>
     <item>
       <title>NVIDIA/physicsnemo (Python)</title>
       <link>https://github.com/NVIDIA/physicsnemo</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 3,746 | &lt;b&gt;周期涨幅&lt;/b&gt;: 37 stars today&lt;br&gt;&lt;br&gt;PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 3,790 | &lt;b&gt;周期涨幅&lt;/b&gt;: 37 stars today&lt;br&gt;&lt;br&gt;PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>vllm-project/vllm-ascend (Python)</title>
       <link>https://github.com/vllm-project/vllm-ascend</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 3,487 | &lt;b&gt;周期涨幅&lt;/b&gt;: 30 stars today&lt;br&gt;&lt;br&gt;Community maintained hardware plugin for vLLM on Huawei Ascend</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 3,503 | &lt;b&gt;周期涨幅&lt;/b&gt;: 30 stars today&lt;br&gt;&lt;br&gt;Community maintained hardware plugin for vLLM on Huawei Ascend</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>aquasecurity/trivy (Go)</title>
       <link>https://github.com/aquasecurity/trivy</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 41,038 | &lt;b&gt;周期涨幅&lt;/b&gt;: 320 stars today&lt;br&gt;&lt;br&gt;Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 41,073 | &lt;b&gt;周期涨幅&lt;/b&gt;: 320 stars today&lt;br&gt;&lt;br&gt;Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>fastrepl/anarlog (Rust)</title>
       <link>https://github.com/fastrepl/anarlog</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 10,413 | &lt;b&gt;周期涨幅&lt;/b&gt;: 16 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 10,504 | &lt;b&gt;周期涨幅&lt;/b&gt;: 16 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>unitycatalog/unitycatalog (Java)</title>
       <link>https://github.com/unitycatalog/unitycatalog</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Java | &lt;b&gt;Star数&lt;/b&gt;: 3,868 | &lt;b&gt;周期涨幅&lt;/b&gt;: 112 stars today&lt;br&gt;&lt;br&gt;Open, Multi-modal Catalog for Data &amp; AI</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Java | &lt;b&gt;Star数&lt;/b&gt;: 3,953 | &lt;b&gt;周期涨幅&lt;/b&gt;: 112 stars today&lt;br&gt;&lt;br&gt;Open, Multi-modal Catalog for Data &amp; AI</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>obra/superpowers (Shell)</title>
       <link>https://github.com/obra/superpowers</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 340,293 | &lt;b&gt;周期涨幅&lt;/b&gt;: 715 stars today&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 340,398 | &lt;b&gt;周期涨幅&lt;/b&gt;: 715 stars today&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>shanraisshan/claude-code-best-practice (HTML)</title>
       <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 73,297 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,179 stars today&lt;br&gt;&lt;br&gt;from vibe coding to agentic engineering - practice makes claude perfect</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 73,455 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,179 stars today&lt;br&gt;&lt;br&gt;from vibe coding to agentic engineering - practice makes claude perfect</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>commaai/openpilot (Python)</title>
       <link>https://github.com/commaai/openpilot</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 65,730 | &lt;b&gt;周期涨幅&lt;/b&gt;: 715 stars today&lt;br&gt;&lt;br&gt;openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 65,798 | &lt;b&gt;周期涨幅&lt;/b&gt;: 715 stars today&lt;br&gt;&lt;br&gt;openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>google-gemini/gemini-skills (Python)</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 6,477 | &lt;b&gt;周期涨幅&lt;/b&gt;: 711 stars today&lt;br&gt;&lt;br&gt;Skills for the Gemini API, SDK and model/agent interactions</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 6,538 | &lt;b&gt;周期涨幅&lt;/b&gt;: 711 stars today&lt;br&gt;&lt;br&gt;Skills for the Gemini API, SDK and model/agent interactions</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>php/php-src (C)</title>
       <link>https://github.com/php/php-src</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C | &lt;b&gt;Star数&lt;/b&gt;: 41,961 | &lt;b&gt;周期涨幅&lt;/b&gt;: 41 stars today&lt;br&gt;&lt;br&gt;The PHP Interpreter</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C | &lt;b&gt;Star数&lt;/b&gt;: 41,974 | &lt;b&gt;周期涨幅&lt;/b&gt;: 41 stars today&lt;br&gt;&lt;br&gt;The PHP Interpreter</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>openai/plugins (JavaScript)</title>
       <link>https://github.com/openai/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 11,894 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,117 stars today&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 11,959 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,117 stars today&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>Leonxlnx/cinetic (TypeScript)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 3,676 | &lt;b&gt;周期涨幅&lt;/b&gt;: 768 stars today&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 3,893 | &lt;b&gt;周期涨幅&lt;/b&gt;: 768 stars today&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
     <item>
       <title>mattpocock/skills (Shell)</title>
       <link>https://github.com/mattpocock/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 351,825 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,242 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
-      <pubDate>Fri, 18 Dec 2026 17:49:25 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 351,958 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,242 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
+      <pubDate>Fri, 18 Dec 2026 21:43:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
