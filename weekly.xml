@@ -7,102 +7,102 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:44:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:04:21 +0000</lastBuildDate>
     <item>
       <title>stablyai/orca (TypeScript)</title>
       <link>https://github.com/stablyai/orca</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 194,336 | &lt;b&gt;周期涨幅&lt;/b&gt;: 19,640 stars this week&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 194,493 | &lt;b&gt;周期涨幅&lt;/b&gt;: 19,242 stars this week&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>jesdga95/basalt (C++)</title>
       <link>https://github.com/jesdga95/basalt</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 8,289 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,461 stars this week&lt;br&gt;&lt;br&gt;Local inference engine optimized for NVIDIA Blackwell</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 8,320 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,300 stars this week&lt;br&gt;&lt;br&gt;Local inference engine optimized for NVIDIA Blackwell</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>shiyu-coder/Kronos (Python)</title>
       <link>https://github.com/shiyu-coder/Kronos</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 50,139 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,358 stars this week&lt;br&gt;&lt;br&gt;Kronos: A Foundation Model for the Language of Financial Markets</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 50,148 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,406 stars this week&lt;br&gt;&lt;br&gt;Kronos: A Foundation Model for the Language of Financial Markets</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>Leonxlnx/cinetic (TypeScript)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 3,893 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,093 stars this week&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 4,028 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,599 stars this week&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>NousResearch/hermes-agent (Python)</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 274,232 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,257 stars this week&lt;br&gt;&lt;br&gt;The agent that grows with you</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 274,275 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,924 stars this week&lt;br&gt;&lt;br&gt;The agent that grows with you</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>koala73/worldmonitor (TypeScript)</title>
       <link>https://github.com/koala73/worldmonitor</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 95,577 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,418 stars this week&lt;br&gt;&lt;br&gt;Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 95,595 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,963 stars this week&lt;br&gt;&lt;br&gt;Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>magnitudedev/magnitude (Rust)</title>
       <link>https://github.com/magnitudedev/magnitude</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 22,273 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,835 stars this week&lt;br&gt;&lt;br&gt;Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 22,357 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,978 stars this week&lt;br&gt;&lt;br&gt;Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>PathOfBuildingCommunity/PathOfBuilding-PoE2 (Lua)</title>
       <link>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Lua | &lt;b&gt;Star数&lt;/b&gt;: 2,335 | &lt;b&gt;周期涨幅&lt;/b&gt;: 307 stars this week&lt;br&gt;&lt;br&gt;暂无描述</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Lua | &lt;b&gt;Star数&lt;/b&gt;: 2,335 | &lt;b&gt;周期涨幅&lt;/b&gt;: 293 stars this week&lt;br&gt;&lt;br&gt;暂无描述</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>shanraisshan/claude-code-best-practice (HTML)</title>
       <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 73,455 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,256 stars this week&lt;br&gt;&lt;br&gt;from vibe coding to agentic engineering - practice makes claude perfect</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 73,586 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,360 stars this week&lt;br&gt;&lt;br&gt;from vibe coding to agentic engineering - practice makes claude perfect</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>zed-industries/gpui (Rust)</title>
       <link>https://github.com/zed-industries/gpui</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 7,751 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,244 stars this week&lt;br&gt;&lt;br&gt;A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 7,766 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,593 stars this week&lt;br&gt;&lt;br&gt;A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>Ray-lea/Argus (Rust)</title>
       <link>https://github.com/Ray-lea/Argus</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 26,022 | &lt;b&gt;周期涨幅&lt;/b&gt;: 11,560 stars this week&lt;br&gt;&lt;br&gt;现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 26,127 | &lt;b&gt;周期涨幅&lt;/b&gt;: 11,510 stars this week&lt;br&gt;&lt;br&gt;现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>langbot-app/LangBot (Python)</title>
       <link>https://github.com/langbot-app/LangBot</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 25,814 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,378 stars this week&lt;br&gt;&lt;br&gt;AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 25,837 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,197 stars this week&lt;br&gt;&lt;br&gt;AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>openai/plugins (JavaScript)</title>
       <link>https://github.com/openai/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 11,959 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,209 stars this week&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 12,007 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,250 stars this week&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>mksglu/context-mode (JavaScript)</title>
       <link>https://github.com/mksglu/context-mode</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 42,480 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,461 stars this week&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 42,516 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,346 stars this week&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>twobirdsfly/Hentai-Park (TypeScript)</title>
       <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 19,856 | &lt;b&gt;周期涨幅&lt;/b&gt;: 13,305 stars this week&lt;br&gt;&lt;br&gt;跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 19,887 | &lt;b&gt;周期涨幅&lt;/b&gt;: 12,361 stars this week&lt;br&gt;&lt;br&gt;跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
     <item>
       <title>BitterSecurity/Decepticon (Python)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 19,929 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,324 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Fri, 18 Dec 2026 21:44:00 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 19,991 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,898 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Sat, 19 Dec 2026 01:04:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
