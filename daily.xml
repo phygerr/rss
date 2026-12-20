@@ -7,90 +7,84 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:57:33 +0000</lastBuildDate>
     <item>
       <title>debpalash/VoiceStudio (Python)</title>
       <link>https://github.com/debpalash/VoiceStudio</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 130,968 | &lt;b&gt;周期涨幅&lt;/b&gt;: 656 stars today&lt;br&gt;&lt;br&gt;VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>ZigZagBoi1/V14.00-v14.23-Research (Assembly)</title>
-      <link>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Assembly | &lt;b&gt;Star数&lt;/b&gt;: 873 | &lt;b&gt;周期涨幅&lt;/b&gt;: 42 stars today&lt;br&gt;&lt;br&gt;Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 131,201 | &lt;b&gt;周期涨幅&lt;/b&gt;: 656 stars today&lt;br&gt;&lt;br&gt;VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>openhackai/OpenHack (TypeScript)</title>
       <link>https://github.com/openhackai/OpenHack</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 2,560 | &lt;b&gt;周期涨幅&lt;/b&gt;: 512 stars today&lt;br&gt;&lt;br&gt;The #1 Open Source Pentest Harness</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 2,745 | &lt;b&gt;周期涨幅&lt;/b&gt;: 512 stars today&lt;br&gt;&lt;br&gt;The #1 Open Source Pentest Harness</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>immich-app/immich (TypeScript)</title>
       <link>https://github.com/immich-app/immich</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 122,721 | &lt;b&gt;周期涨幅&lt;/b&gt;: 684 stars today&lt;br&gt;&lt;br&gt;High performance self-hosted photo and video management solution.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 122,848 | &lt;b&gt;周期涨幅&lt;/b&gt;: 684 stars today&lt;br&gt;&lt;br&gt;High performance self-hosted photo and video management solution.</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>fastrepl/anarlog (Rust)</title>
       <link>https://github.com/fastrepl/anarlog</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 11,457 | &lt;b&gt;周期涨幅&lt;/b&gt;: 532 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 11,603 | &lt;b&gt;周期涨幅&lt;/b&gt;: 532 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>SnailSploit/Claude-Red (Python)</title>
       <link>https://github.com/SnailSploit/Claude-Red</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 12,792 | &lt;b&gt;周期涨幅&lt;/b&gt;: 191 stars today&lt;br&gt;&lt;br&gt;claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 12,862 | &lt;b&gt;周期涨幅&lt;/b&gt;: 191 stars today&lt;br&gt;&lt;br&gt;claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>google-research/harness2 (Python)</title>
       <link>https://github.com/google-research/harness2</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 30,662 | &lt;b&gt;周期涨幅&lt;/b&gt;: 357 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 30,784 | &lt;b&gt;周期涨幅&lt;/b&gt;: 357 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>sickn33/agentic-awesome-skills (Python)</title>
       <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 52,546 | &lt;b&gt;周期涨幅&lt;/b&gt;: 613 stars today&lt;br&gt;&lt;br&gt;3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 52,665 | &lt;b&gt;周期涨幅&lt;/b&gt;: 613 stars today&lt;br&gt;&lt;br&gt;3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>antirez/ds4 (C)</title>
       <link>https://github.com/antirez/ds4</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C | &lt;b&gt;Star数&lt;/b&gt;: 24,977 | &lt;b&gt;周期涨幅&lt;/b&gt;: 202 stars today&lt;br&gt;&lt;br&gt;DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C | &lt;b&gt;Star数&lt;/b&gt;: 25,009 | &lt;b&gt;周期涨幅&lt;/b&gt;: 202 stars today&lt;br&gt;&lt;br&gt;DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>1jehuang/jcode (Rust)</title>
       <link>https://github.com/1jehuang/jcode</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 22,911 | &lt;b&gt;周期涨幅&lt;/b&gt;: 180 stars today&lt;br&gt;&lt;br&gt;High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 22,984 | &lt;b&gt;周期涨幅&lt;/b&gt;: 180 stars today&lt;br&gt;&lt;br&gt;High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>ag-ui-protocol/ag-ui (TypeScript)</title>
       <link>https://github.com/ag-ui-protocol/ag-ui</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 23,200 | &lt;b&gt;周期涨幅&lt;/b&gt;: 94 stars today&lt;br&gt;&lt;br&gt;AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 23,264 | &lt;b&gt;周期涨幅&lt;/b&gt;: 91 stars today&lt;br&gt;&lt;br&gt;AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>Leonxlnx/cinetic (TypeScript)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 6,327 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,368 stars today&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 6,596 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,368 stars today&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>HiveForensics-AI/knolo-core (JavaScript)</title>
       <link>https://github.com/HiveForensics-AI/knolo-core</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 658 | &lt;b&gt;周期涨幅&lt;/b&gt;: 326 stars today&lt;br&gt;&lt;br&gt;The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 720 | &lt;b&gt;周期涨幅&lt;/b&gt;: 326 stars today&lt;br&gt;&lt;br&gt;The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
     <item>
       <title>google/GNM (Python)</title>
       <link>https://github.com/google/GNM</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 3,747 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,241 stars today&lt;br&gt;&lt;br&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 3,969 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,241 stars today&lt;br&gt;&lt;br&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
+      <pubDate>Sun, 20 Dec 2026 19:57:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
