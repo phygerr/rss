@@ -7,108 +7,108 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:21:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:29:51 +0000</lastBuildDate>
     <item>
       <title>kajisho5/ffmpeg-skill (Python)</title>
       <link>https://github.com/kajisho5/ffmpeg-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 18,122 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,770 stars this month&lt;br&gt;&lt;br&gt;Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 18,160 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,511 stars this month&lt;br&gt;&lt;br&gt;Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>LadybirdBrowser/ladybird (Rust)</title>
       <link>https://github.com/LadybirdBrowser/ladybird</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 72,472 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,425 stars this month&lt;br&gt;&lt;br&gt;Truly independent web browser</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 72,486 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,531 stars this month&lt;br&gt;&lt;br&gt;Truly independent web browser</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>MengTo/Skills (HTML)</title>
       <link>https://github.com/MengTo/Skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 11,652 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,233 stars this month&lt;br&gt;&lt;br&gt;Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 11,704 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,700 stars this month&lt;br&gt;&lt;br&gt;Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>obra/superpowers (Shell)</title>
       <link>https://github.com/obra/superpowers</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 341,313 | &lt;b&gt;周期涨幅&lt;/b&gt;: 21,910 stars this month&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 341,360 | &lt;b&gt;周期涨幅&lt;/b&gt;: 21,489 stars this month&lt;br&gt;&lt;br&gt;An agentic skills framework &amp; software development methodology that works.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>anthropics/skills (Python)</title>
       <link>https://github.com/anthropics/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 210,230 | &lt;b&gt;周期涨幅&lt;/b&gt;: 12,795 stars this month&lt;br&gt;&lt;br&gt;Public repository for Agent Skills</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 210,278 | &lt;b&gt;周期涨幅&lt;/b&gt;: 12,753 stars this month&lt;br&gt;&lt;br&gt;Public repository for Agent Skills</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>mksglu/context-mode (JavaScript)</title>
       <link>https://github.com/mksglu/context-mode</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 43,214 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,666 stars this month&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 43,287 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,968 stars this month&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>VoltAgent/awesome-design-md (多语言 / 其它)</title>
       <link>https://github.com/VoltAgent/awesome-design-md</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: 多语言 / 其它 | &lt;b&gt;Star数&lt;/b&gt;: 143,299 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14,999 stars this month&lt;br&gt;&lt;br&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: 多语言 / 其它 | &lt;b&gt;Star数&lt;/b&gt;: 143,363 | &lt;b&gt;周期涨幅&lt;/b&gt;: 15,222 stars this month&lt;br&gt;&lt;br&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>google-labs-code/stitch-skills (TypeScript)</title>
       <link>https://github.com/google-labs-code/stitch-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 18,571 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,057 stars this month&lt;br&gt;&lt;br&gt;A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 18,580 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,815 stars this month&lt;br&gt;&lt;br&gt;A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>cursor/plugins (TypeScript)</title>
       <link>https://github.com/cursor/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 26,658 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,069 stars this month&lt;br&gt;&lt;br&gt;Cursor plugin specification and official plugins</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 26,690 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,997 stars this month&lt;br&gt;&lt;br&gt;Cursor plugin specification and official plugins</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>HKUDS/CLI-Anything (Python)</title>
       <link>https://github.com/HKUDS/CLI-Anything</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 74,973 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14,808 stars this month&lt;br&gt;&lt;br&gt;"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 75,006 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14,224 stars this month&lt;br&gt;&lt;br&gt;"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>pingdotgg/t3code (TypeScript)</title>
       <link>https://github.com/pingdotgg/t3code</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 106,630 | &lt;b&gt;周期涨幅&lt;/b&gt;: 40,427 stars this month&lt;br&gt;&lt;br&gt;The best way to control Claude Code, Codex and more from any computer or phone</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 106,716 | &lt;b&gt;周期涨幅&lt;/b&gt;: 40,056 stars this month&lt;br&gt;&lt;br&gt;The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>p-e-w/heretic (Python)</title>
       <link>https://github.com/p-e-w/heretic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 48,806 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,031 stars this month&lt;br&gt;&lt;br&gt;Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 48,911 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,220 stars this month&lt;br&gt;&lt;br&gt;Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>stablyai/orca (TypeScript)</title>
       <link>https://github.com/stablyai/orca</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 198,778 | &lt;b&gt;周期涨幅&lt;/b&gt;: 67,271 stars this month&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 199,293 | &lt;b&gt;周期涨幅&lt;/b&gt;: 68,391 stars this month&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>mvanhorn/last30days-skill (Python)</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 86,172 | &lt;b&gt;周期涨幅&lt;/b&gt;: 15,712 stars this month&lt;br&gt;&lt;br&gt;The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 86,209 | &lt;b&gt;周期涨幅&lt;/b&gt;: 15,273 stars this month&lt;br&gt;&lt;br&gt;The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>openai/plugins (JavaScript)</title>
       <link>https://github.com/openai/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 12,434 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,307 stars this month&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 12,459 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,445 stars this month&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>elementalsouls/Claude-BugHunter (Python)</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 39,923 | &lt;b&gt;周期涨幅&lt;/b&gt;: 28,307 stars this month&lt;br&gt;&lt;br&gt;A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 39,966 | &lt;b&gt;周期涨幅&lt;/b&gt;: 26,947 stars this month&lt;br&gt;&lt;br&gt;A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
     <item>
       <title>BaaRai/ARTEX (Go)</title>
       <link>https://github.com/BaaRai/ARTEX</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 47,670 | &lt;b&gt;周期涨幅&lt;/b&gt;: 36,442 stars this month&lt;br&gt;&lt;br&gt;ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
-      <pubDate>Sun, 20 Dec 2026 23:21:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 47,801 | &lt;b&gt;周期涨幅&lt;/b&gt;: 34,850 stars this month&lt;br&gt;&lt;br&gt;ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
