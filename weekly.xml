@@ -7,102 +7,96 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:33:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:50:51 +0000</lastBuildDate>
     <item>
       <title>HKUDS/Vibe-Trading (Python)</title>
       <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 42,236 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,452 stars this week&lt;br&gt;&lt;br&gt;"Vibe-Trading: Your Personal Trading Agent"</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 42,355 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,452 stars this week&lt;br&gt;&lt;br&gt;"Vibe-Trading: Your Personal Trading Agent"</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>0x4m4/hexstrike-ai (Python)</title>
       <link>https://github.com/0x4m4/hexstrike-ai</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 16,373 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,794 stars this week&lt;br&gt;&lt;br&gt;HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 16,415 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,794 stars this week&lt;br&gt;&lt;br&gt;HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>horizon-rust/horizon (Rust)</title>
       <link>https://github.com/horizon-rust/horizon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 15,694 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,261 stars this week&lt;br&gt;&lt;br&gt;Minecraft 26.3 rewritten in Rust.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>sickn33/agentic-awesome-skills (Python)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 54,117 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,921 stars this week&lt;br&gt;&lt;br&gt;3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 15,742 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,261 stars this week&lt;br&gt;&lt;br&gt;Minecraft 26.3 rewritten in Rust.</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>commaai/openpilot (Python)</title>
       <link>https://github.com/commaai/openpilot</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 66,523 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,104 stars this week&lt;br&gt;&lt;br&gt;openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 66,559 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,104 stars this week&lt;br&gt;&lt;br&gt;openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>mattpocock/skills (Shell)</title>
       <link>https://github.com/mattpocock/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 355,261 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,815 stars this week&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 355,393 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,815 stars this week&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>fastrepl/anarlog (Rust)</title>
       <link>https://github.com/fastrepl/anarlog</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 13,056 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,079 stars this week&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 13,194 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,079 stars this week&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>twobirdsfly/Hentai-Park (TypeScript)</title>
       <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 24,279 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,060 stars this week&lt;br&gt;&lt;br&gt;跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 24,341 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,060 stars this week&lt;br&gt;&lt;br&gt;跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>google-gemini/gemini-skills (Python)</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,714 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,247 stars this week&lt;br&gt;&lt;br&gt;Skills for the Gemini API, SDK and model/agent interactions</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,743 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,247 stars this week&lt;br&gt;&lt;br&gt;Skills for the Gemini API, SDK and model/agent interactions</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>Ray-lea/Argus (Rust)</title>
       <link>https://github.com/Ray-lea/Argus</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 32,575 | &lt;b&gt;周期涨幅&lt;/b&gt;: 11,237 stars this week&lt;br&gt;&lt;br&gt;现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 32,781 | &lt;b&gt;周期涨幅&lt;/b&gt;: 11,237 stars this week&lt;br&gt;&lt;br&gt;现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>danieldaeschle/rusty-teams (Rust)</title>
       <link>https://github.com/danieldaeschle/rusty-teams</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 3,723 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,750 stars this week&lt;br&gt;&lt;br&gt;A fast, native Microsoft Teams chat client.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 3,759 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,750 stars this week&lt;br&gt;&lt;br&gt;A fast, native Microsoft Teams chat client.</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>deepseek-ai/3FS (C++)</title>
       <link>https://github.com/deepseek-ai/3FS</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 12,006 | &lt;b&gt;周期涨幅&lt;/b&gt;: 830 stars this week&lt;br&gt;&lt;br&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 12,084 | &lt;b&gt;周期涨幅&lt;/b&gt;: 830 stars this week&lt;br&gt;&lt;br&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>BitterSecurity/Decepticon (Python)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 22,410 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,514 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 22,572 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,514 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>shanraisshan/claude-code-best-practice (HTML)</title>
       <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 75,071 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,857 stars this week&lt;br&gt;&lt;br&gt;from vibe coding to agentic engineering - practice makes claude perfect</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 75,163 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,857 stars this week&lt;br&gt;&lt;br&gt;from vibe coding to agentic engineering - practice makes claude perfect</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>openai/plugins (JavaScript)</title>
       <link>https://github.com/openai/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 12,752 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,891 stars this week&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 12,777 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,891 stars this week&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
     <item>
       <title>Leonxlnx/cinetic (TypeScript)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 10,103 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,203 stars this week&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
-      <pubDate>Tue, 22 Dec 2026 16:33:28 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 10,340 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,203 stars this week&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Tue, 22 Dec 2026 21:50:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
