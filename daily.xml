@@ -7,102 +7,108 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:45:17 +0000</lastBuildDate>
     <item>
       <title>MengTo/Skills (HTML)</title>
       <link>https://github.com/MengTo/Skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 12,494 | &lt;b&gt;周期涨幅&lt;/b&gt;: 505 stars today&lt;br&gt;&lt;br&gt;Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 12,751 | &lt;b&gt;周期涨幅&lt;/b&gt;: 505 stars today&lt;br&gt;&lt;br&gt;Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>ZhuLinsen/daily_stock_analysis (Python)</title>
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 78,186 | &lt;b&gt;周期涨幅&lt;/b&gt;: 137 stars today&lt;br&gt;&lt;br&gt;LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 78,424 | &lt;b&gt;周期涨幅&lt;/b&gt;: 137 stars today&lt;br&gt;&lt;br&gt;LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>deepseek-ai/3FS (C++)</title>
       <link>https://github.com/deepseek-ai/3FS</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 11,641 | &lt;b&gt;周期涨幅&lt;/b&gt;: 396 stars today&lt;br&gt;&lt;br&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 11,844 | &lt;b&gt;周期涨幅&lt;/b&gt;: 396 stars today&lt;br&gt;&lt;br&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>anomalyco/rune (Rust)</title>
+      <link>https://github.com/anomalyco/rune</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 13,771 | &lt;b&gt;周期涨幅&lt;/b&gt;: 221 stars today&lt;br&gt;&lt;br&gt;Rune: Native UI framework</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>HiveForensics-AI/knolo-core (JavaScript)</title>
       <link>https://github.com/HiveForensics-AI/knolo-core</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 1,211 | &lt;b&gt;周期涨幅&lt;/b&gt;: 471 stars today&lt;br&gt;&lt;br&gt;The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 1,300 | &lt;b&gt;周期涨幅&lt;/b&gt;: 471 stars today&lt;br&gt;&lt;br&gt;The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>HuskerMinion/techo5 (Go)</title>
       <link>https://github.com/HuskerMinion/techo5</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 1,750 | &lt;b&gt;周期涨幅&lt;/b&gt;: 159 stars today&lt;br&gt;&lt;br&gt;Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 1,859 | &lt;b&gt;周期涨幅&lt;/b&gt;: 159 stars today&lt;br&gt;&lt;br&gt;Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>1jehuang/jcode (Rust)</title>
       <link>https://github.com/1jehuang/jcode</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 23,457 | &lt;b&gt;周期涨幅&lt;/b&gt;: 442 stars today&lt;br&gt;&lt;br&gt;High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 23,567 | &lt;b&gt;周期涨幅&lt;/b&gt;: 442 stars today&lt;br&gt;&lt;br&gt;High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>affaan-m/ECC (JavaScript)</title>
       <link>https://github.com/affaan-m/ECC</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 326,344 | &lt;b&gt;周期涨幅&lt;/b&gt;: 616 stars today&lt;br&gt;&lt;br&gt;The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 326,496 | &lt;b&gt;周期涨幅&lt;/b&gt;: 616 stars today&lt;br&gt;&lt;br&gt;The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>scenario-labs/skills (Python)</title>
       <link>https://github.com/scenario-labs/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 5,718 | &lt;b&gt;周期涨幅&lt;/b&gt;: 115 stars today&lt;br&gt;&lt;br&gt;Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 5,895 | &lt;b&gt;周期涨幅&lt;/b&gt;: 115 stars today&lt;br&gt;&lt;br&gt;Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>NVIDIA/garak (Python)</title>
       <link>https://github.com/NVIDIA/garak</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,930 | &lt;b&gt;周期涨幅&lt;/b&gt;: 678 stars today&lt;br&gt;&lt;br&gt;the LLM vulnerability scanner</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 12,161 | &lt;b&gt;周期涨幅&lt;/b&gt;: 678 stars today&lt;br&gt;&lt;br&gt;the LLM vulnerability scanner</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>HKUDS/Vibe-Trading (Python)</title>
       <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 41,747 | &lt;b&gt;周期涨幅&lt;/b&gt;: 311 stars today&lt;br&gt;&lt;br&gt;"Vibe-Trading: Your Personal Trading Agent"</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 41,986 | &lt;b&gt;周期涨幅&lt;/b&gt;: 311 stars today&lt;br&gt;&lt;br&gt;"Vibe-Trading: Your Personal Trading Agent"</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>fastrepl/anarlog (Rust)</title>
       <link>https://github.com/fastrepl/anarlog</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 12,591 | &lt;b&gt;周期涨幅&lt;/b&gt;: 793 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 12,834 | &lt;b&gt;周期涨幅&lt;/b&gt;: 793 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>debpalash/VoiceStudio (Python)</title>
       <link>https://github.com/debpalash/VoiceStudio</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 133,227 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,640 stars today&lt;br&gt;&lt;br&gt;VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 133,721 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,640 stars today&lt;br&gt;&lt;br&gt;VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>openhackai/OpenHack (TypeScript)</title>
       <link>https://github.com/openhackai/OpenHack</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 4,135 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,134 stars today&lt;br&gt;&lt;br&gt;The #1 Open Source Pentest Harness</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 4,453 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,134 stars today&lt;br&gt;&lt;br&gt;The #1 Open Source Pentest Harness</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>google/GNM (Python)</title>
       <link>https://github.com/google/GNM</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 6,769 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,839 stars today&lt;br&gt;&lt;br&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,428 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,839 stars today&lt;br&gt;&lt;br&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>Leonxlnx/cinetic (TypeScript)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 8,977 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,926 stars today&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 9,591 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,926 stars today&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
     <item>
       <title>sickn33/agentic-awesome-skills (Python)</title>
       <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 53,456 | &lt;b&gt;周期涨幅&lt;/b&gt;: 753 stars today&lt;br&gt;&lt;br&gt;3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <pubDate>Tue, 22 Dec 2026 02:00:01 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 53,830 | &lt;b&gt;周期涨幅&lt;/b&gt;: 753 stars today&lt;br&gt;&lt;br&gt;3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
