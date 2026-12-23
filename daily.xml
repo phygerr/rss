@@ -7,132 +7,126 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:00:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:41:31 +0000</lastBuildDate>
     <item>
       <title>hacksider/Deep-Live-Cam (Python)</title>
       <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 100,717 | &lt;b&gt;周期涨幅&lt;/b&gt;: 417 stars today&lt;br&gt;&lt;br&gt;real time face swap and one-click video deepfake with only a single image</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 101,020 | &lt;b&gt;周期涨幅&lt;/b&gt;: 417 stars today&lt;br&gt;&lt;br&gt;real time face swap and one-click video deepfake with only a single image</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>Leonxlnx/cinetic (TypeScript)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 10,499 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,949 stars today&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 10,910 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,949 stars today&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>vitejs/vite (TypeScript)</title>
       <link>https://github.com/vitejs/vite</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 84,803 | &lt;b&gt;周期涨幅&lt;/b&gt;: 42 stars today&lt;br&gt;&lt;br&gt;Next generation frontend tooling. It's fast!</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 84,887 | &lt;b&gt;周期涨幅&lt;/b&gt;: 42 stars today&lt;br&gt;&lt;br&gt;Next generation frontend tooling. It's fast!</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>Jakubantalik/transitions.dev (HTML)</title>
       <link>https://github.com/Jakubantalik/transitions.dev</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 7,491 | &lt;b&gt;周期涨幅&lt;/b&gt;: 127 stars today&lt;br&gt;&lt;br&gt;UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 7,647 | &lt;b&gt;周期涨幅&lt;/b&gt;: 127 stars today&lt;br&gt;&lt;br&gt;UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>earendil-works/pi (TypeScript)</title>
       <link>https://github.com/earendil-works/pi</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 128,572 | &lt;b&gt;周期涨幅&lt;/b&gt;: 321 stars today&lt;br&gt;&lt;br&gt;AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 128,713 | &lt;b&gt;周期涨幅&lt;/b&gt;: 321 stars today&lt;br&gt;&lt;br&gt;AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>fastrepl/anarlog (Rust)</title>
       <link>https://github.com/fastrepl/anarlog</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 13,290 | &lt;b&gt;周期涨幅&lt;/b&gt;: 802 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 13,462 | &lt;b&gt;周期涨幅&lt;/b&gt;: 802 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill (Python)</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 167,398 | &lt;b&gt;周期涨幅&lt;/b&gt;: 432 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 167,755 | &lt;b&gt;周期涨幅&lt;/b&gt;: 432 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>twbs/bootstrap (JavaScript)</title>
       <link>https://github.com/twbs/bootstrap</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 175,414 | &lt;b&gt;周期涨幅&lt;/b&gt;: 22 stars today&lt;br&gt;&lt;br&gt;The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 175,500 | &lt;b&gt;周期涨幅&lt;/b&gt;: 22 stars today&lt;br&gt;&lt;br&gt;The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>1jehuang/jcode (Rust)</title>
       <link>https://github.com/1jehuang/jcode</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 23,760 | &lt;b&gt;周期涨幅&lt;/b&gt;: 338 stars today&lt;br&gt;&lt;br&gt;High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 23,826 | &lt;b&gt;周期涨幅&lt;/b&gt;: 338 stars today&lt;br&gt;&lt;br&gt;High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>MengTo/Skills (HTML)</title>
       <link>https://github.com/MengTo/Skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 13,192 | &lt;b&gt;周期涨幅&lt;/b&gt;: 920 stars today&lt;br&gt;&lt;br&gt;Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 13,346 | &lt;b&gt;周期涨幅&lt;/b&gt;: 920 stars today&lt;br&gt;&lt;br&gt;Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>openhackai/OpenHack (TypeScript)</title>
       <link>https://github.com/openhackai/OpenHack</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 5,051 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,089 stars today&lt;br&gt;&lt;br&gt;The #1 Open Source Pentest Harness</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 5,287 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,089 stars today&lt;br&gt;&lt;br&gt;The #1 Open Source Pentest Harness</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>alibaba/open-code-review (Go)</title>
       <link>https://github.com/alibaba/open-code-review</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 60,024 | &lt;b&gt;周期涨幅&lt;/b&gt;: 63 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 60,152 | &lt;b&gt;周期涨幅&lt;/b&gt;: 63 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>google-research/harness2 (Python)</title>
       <link>https://github.com/google-research/harness2</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 32,490 | &lt;b&gt;周期涨幅&lt;/b&gt;: 510 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 32,709 | &lt;b&gt;周期涨幅&lt;/b&gt;: 510 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>NVIDIA/garak (Python)</title>
       <link>https://github.com/NVIDIA/garak</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 12,549 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,025 stars today&lt;br&gt;&lt;br&gt;the LLM vulnerability scanner</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 12,679 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,025 stars today&lt;br&gt;&lt;br&gt;the LLM vulnerability scanner</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>HKUDS/Vibe-Trading (Python)</title>
       <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 42,463 | &lt;b&gt;周期涨幅&lt;/b&gt;: 838 stars today&lt;br&gt;&lt;br&gt;"Vibe-Trading: Your Personal Trading Agent"</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 42,726 | &lt;b&gt;周期涨幅&lt;/b&gt;: 838 stars today&lt;br&gt;&lt;br&gt;"Vibe-Trading: Your Personal Trading Agent"</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>sickn33/agentic-awesome-skills (Python)</title>
       <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 54,227 | &lt;b&gt;周期涨幅&lt;/b&gt;: 828 stars today&lt;br&gt;&lt;br&gt;3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 54,408 | &lt;b&gt;周期涨幅&lt;/b&gt;: 828 stars today&lt;br&gt;&lt;br&gt;3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>google/skills (Python)</title>
       <link>https://github.com/google/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 26,759 | &lt;b&gt;周期涨幅&lt;/b&gt;: 117 stars today&lt;br&gt;&lt;br&gt;Agent Skills for Google products and technologies</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>kalil0321/reverse-api-engineer (Python)</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,935 | &lt;b&gt;周期涨幅&lt;/b&gt;: 324 stars today&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 26,903 | &lt;b&gt;周期涨幅&lt;/b&gt;: 117 stars today&lt;br&gt;&lt;br&gt;Agent Skills for Google products and technologies</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>deepseek-ai/3FS (C++)</title>
       <link>https://github.com/deepseek-ai/3FS</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 12,160 | &lt;b&gt;周期涨幅&lt;/b&gt;: 568 stars today&lt;br&gt;&lt;br&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 12,331 | &lt;b&gt;周期涨幅&lt;/b&gt;: 568 stars today&lt;br&gt;&lt;br&gt;A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>google/GNM (Python)</title>
       <link>https://github.com/google/GNM</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 8,270 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,312 stars today&lt;br&gt;&lt;br&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 8,572 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,312 stars today&lt;br&gt;&lt;br&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
     <item>
       <title>NVIDIA/NOCA (Python)</title>
       <link>https://github.com/NVIDIA/NOCA</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 8,920 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,518 stars today&lt;br&gt;&lt;br&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
-      <pubDate>Wed, 23 Dec 2026 02:00:13 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,738 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,518 stars today&lt;br&gt;&lt;br&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
