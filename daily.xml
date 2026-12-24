@@ -7,144 +7,144 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:47:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:31:29 +0000</lastBuildDate>
     <item>
       <title>evanw/esbuild (Go)</title>
       <link>https://github.com/evanw/esbuild</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 40,322 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4 stars today&lt;br&gt;&lt;br&gt;An extremely fast bundler for the web</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 40,366 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4 stars today&lt;br&gt;&lt;br&gt;An extremely fast bundler for the web</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>mrdoob/three.js (JavaScript)</title>
       <link>https://github.com/mrdoob/three.js</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 122,306 | &lt;b&gt;周期涨幅&lt;/b&gt;: 150 stars today&lt;br&gt;&lt;br&gt;JavaScript 3D Library.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 122,438 | &lt;b&gt;周期涨幅&lt;/b&gt;: 150 stars today&lt;br&gt;&lt;br&gt;JavaScript 3D Library.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>alibaba/open-code-review (Go)</title>
       <link>https://github.com/alibaba/open-code-review</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 60,393 | &lt;b&gt;周期涨幅&lt;/b&gt;: 414 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 60,577 | &lt;b&gt;周期涨幅&lt;/b&gt;: 414 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>appwrite/appwrite (TypeScript)</title>
       <link>https://github.com/appwrite/appwrite</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 59,230 | &lt;b&gt;周期涨幅&lt;/b&gt;: 34 stars today&lt;br&gt;&lt;br&gt;The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 59,308 | &lt;b&gt;周期涨幅&lt;/b&gt;: 34 stars today&lt;br&gt;&lt;br&gt;The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>earendil-works/pi (TypeScript)</title>
       <link>https://github.com/earendil-works/pi</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 128,990 | &lt;b&gt;周期涨幅&lt;/b&gt;: 526 stars today&lt;br&gt;&lt;br&gt;AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 129,114 | &lt;b&gt;周期涨幅&lt;/b&gt;: 526 stars today&lt;br&gt;&lt;br&gt;AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>NVIDIA/NOCA (Python)</title>
       <link>https://github.com/NVIDIA/NOCA</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,215 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,957 stars today&lt;br&gt;&lt;br&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,530 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,957 stars today&lt;br&gt;&lt;br&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>kalil0321/reverse-api-engineer (Python)</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 8,664 | &lt;b&gt;周期涨幅&lt;/b&gt;: 851 stars today&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,063 | &lt;b&gt;周期涨幅&lt;/b&gt;: 851 stars today&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>keycloak/keycloak (Java)</title>
       <link>https://github.com/keycloak/keycloak</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Java | &lt;b&gt;Star数&lt;/b&gt;: 38,597 | &lt;b&gt;周期涨幅&lt;/b&gt;: 23 stars today&lt;br&gt;&lt;br&gt;Open Source Identity and Access Management For Modern Applications and Services</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Java | &lt;b&gt;Star数&lt;/b&gt;: 38,691 | &lt;b&gt;周期涨幅&lt;/b&gt;: 23 stars today&lt;br&gt;&lt;br&gt;Open Source Identity and Access Management For Modern Applications and Services</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>mongodb/mongo (C++)</title>
       <link>https://github.com/mongodb/mongo</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 28,787 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7 stars today&lt;br&gt;&lt;br&gt;The MongoDB Database</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 28,830 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7 stars today&lt;br&gt;&lt;br&gt;The MongoDB Database</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill (Python)</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 168,585 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,249 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 168,977 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,249 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>gohugoio/hugo (Go)</title>
       <link>https://github.com/gohugoio/hugo</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 90,886 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14 stars today&lt;br&gt;&lt;br&gt;The world’s fastest framework for building websites.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 91,013 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14 stars today&lt;br&gt;&lt;br&gt;The world’s fastest framework for building websites.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>ruvnet/RuView (Rust)</title>
       <link>https://github.com/ruvnet/RuView</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 110,079 | &lt;b&gt;周期涨幅&lt;/b&gt;: 649 stars today&lt;br&gt;&lt;br&gt;π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 110,255 | &lt;b&gt;周期涨幅&lt;/b&gt;: 649 stars today&lt;br&gt;&lt;br&gt;π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>eslint/eslint (JavaScript)</title>
       <link>https://github.com/eslint/eslint</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 27,781 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4 stars today&lt;br&gt;&lt;br&gt;Find and fix problems in your JavaScript code.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 27,803 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4 stars today&lt;br&gt;&lt;br&gt;Find and fix problems in your JavaScript code.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>electron/electron (C++)</title>
       <link>https://github.com/electron/electron</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 124,525 | &lt;b&gt;周期涨幅&lt;/b&gt;: 17 stars today&lt;br&gt;&lt;br&gt;Build cross-platform desktop apps with JavaScript, HTML, and CSS</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 124,589 | &lt;b&gt;周期涨幅&lt;/b&gt;: 17 stars today&lt;br&gt;&lt;br&gt;Build cross-platform desktop apps with JavaScript, HTML, and CSS</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>n8n-io/n8n (TypeScript)</title>
       <link>https://github.com/n8n-io/n8n</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 215,157 | &lt;b&gt;周期涨幅&lt;/b&gt;: 139 stars today&lt;br&gt;&lt;br&gt;Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 215,283 | &lt;b&gt;周期涨幅&lt;/b&gt;: 139 stars today&lt;br&gt;&lt;br&gt;Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>vllm-project/vllm (Python)</title>
       <link>https://github.com/vllm-project/vllm</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 99,429 | &lt;b&gt;周期涨幅&lt;/b&gt;: 55 stars today&lt;br&gt;&lt;br&gt;A high-throughput and memory-efficient inference and serving engine for LLMs</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 99,484 | &lt;b&gt;周期涨幅&lt;/b&gt;: 55 stars today&lt;br&gt;&lt;br&gt;A high-throughput and memory-efficient inference and serving engine for LLMs</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>dmlc/xgboost (C++)</title>
       <link>https://github.com/dmlc/xgboost</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 29,172 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5 stars today&lt;br&gt;&lt;br&gt;Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 29,220 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5 stars today&lt;br&gt;&lt;br&gt;Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>golang/go (Go)</title>
       <link>https://github.com/golang/go</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 138,407 | &lt;b&gt;周期涨幅&lt;/b&gt;: 45 stars today&lt;br&gt;&lt;br&gt;The Go programming language</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 138,468 | &lt;b&gt;周期涨幅&lt;/b&gt;: 45 stars today&lt;br&gt;&lt;br&gt;The Go programming language</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>sveltejs/svelte (JavaScript)</title>
       <link>https://github.com/sveltejs/svelte</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 90,243 | &lt;b&gt;周期涨幅&lt;/b&gt;: 24 stars today&lt;br&gt;&lt;br&gt;web development for the rest of us</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 90,296 | &lt;b&gt;周期涨幅&lt;/b&gt;: 24 stars today&lt;br&gt;&lt;br&gt;web development for the rest of us</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>solidjs/solid (TypeScript)</title>
       <link>https://github.com/solidjs/solid</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 37,194 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1 star today&lt;br&gt;&lt;br&gt;A declarative, efficient, and flexible JavaScript library for building user interfaces.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 37,262 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1 star today&lt;br&gt;&lt;br&gt;A declarative, efficient, and flexible JavaScript library for building user interfaces.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>apache/kafka (Java)</title>
       <link>https://github.com/apache/kafka</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Java | &lt;b&gt;Star数&lt;/b&gt;: 34,457 | &lt;b&gt;周期涨幅&lt;/b&gt;: 17 stars today&lt;br&gt;&lt;br&gt;Apache Kafka - A distributed event streaming platform</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Java | &lt;b&gt;Star数&lt;/b&gt;: 34,515 | &lt;b&gt;周期涨幅&lt;/b&gt;: 17 stars today&lt;br&gt;&lt;br&gt;Apache Kafka - A distributed event streaming platform</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>pydantic/pydantic (Python)</title>
       <link>https://github.com/pydantic/pydantic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 30,164 | &lt;b&gt;周期涨幅&lt;/b&gt;: 34 stars today&lt;br&gt;&lt;br&gt;Data validation using Python type hints</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 30,348 | &lt;b&gt;周期涨幅&lt;/b&gt;: 34 stars today&lt;br&gt;&lt;br&gt;Data validation using Python type hints</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
     <item>
       <title>mlflow/mlflow (Python)</title>
       <link>https://github.com/mlflow/mlflow</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 29,515 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14 stars today&lt;br&gt;&lt;br&gt;The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
-      <pubDate>Thu, 24 Dec 2026 01:47:30 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 29,891 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14 stars today&lt;br&gt;&lt;br&gt;The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
+      <pubDate>Thu, 24 Dec 2026 08:31:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
