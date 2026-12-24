@@ -7,114 +7,114 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:14:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:24:27 +0000</lastBuildDate>
     <item>
       <title>x119/OpenIHU (Python)</title>
       <link>https://github.com/x119/OpenIHU</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 197 | &lt;b&gt;周期涨幅&lt;/b&gt;: 37 stars today&lt;br&gt;&lt;br&gt;Take control of your Volvo.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 217 | &lt;b&gt;周期涨幅&lt;/b&gt;: 37 stars today&lt;br&gt;&lt;br&gt;Take control of your Volvo.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>Thysrael/Horizon (Python)</title>
       <link>https://github.com/Thysrael/Horizon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 16,694 | &lt;b&gt;周期涨幅&lt;/b&gt;: 360 stars today&lt;br&gt;&lt;br&gt;📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 16,859 | &lt;b&gt;周期涨幅&lt;/b&gt;: 360 stars today&lt;br&gt;&lt;br&gt;📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>pydantic/monty (Rust)</title>
       <link>https://github.com/pydantic/monty</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 9,786 | &lt;b&gt;周期涨幅&lt;/b&gt;: 124 stars today&lt;br&gt;&lt;br&gt;A secure Python sandbox, written in Rust, for code written by AI.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 9,828 | &lt;b&gt;周期涨幅&lt;/b&gt;: 124 stars today&lt;br&gt;&lt;br&gt;A secure Python sandbox, written in Rust, for code written by AI.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>anthropics/sandbox-runtime (TypeScript)</title>
       <link>https://github.com/anthropics/sandbox-runtime</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 8,234 | &lt;b&gt;周期涨幅&lt;/b&gt;: 429 stars today&lt;br&gt;&lt;br&gt;A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 8,317 | &lt;b&gt;周期涨幅&lt;/b&gt;: 429 stars today&lt;br&gt;&lt;br&gt;A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>pingdotgg/t3code (TypeScript)</title>
       <link>https://github.com/pingdotgg/t3code</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 110,585 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,050 stars today&lt;br&gt;&lt;br&gt;The best way to control Claude Code, Codex and more from any computer or phone</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 110,859 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,050 stars today&lt;br&gt;&lt;br&gt;The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>anthropics/skills (Python)</title>
       <link>https://github.com/anthropics/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 211,657 | &lt;b&gt;周期涨幅&lt;/b&gt;: 417 stars today&lt;br&gt;&lt;br&gt;Public repository for Agent Skills</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 211,813 | &lt;b&gt;周期涨幅&lt;/b&gt;: 417 stars today&lt;br&gt;&lt;br&gt;Public repository for Agent Skills</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>fastrepl/anarlog (Rust)</title>
       <link>https://github.com/fastrepl/anarlog</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 13,999 | &lt;b&gt;周期涨幅&lt;/b&gt;: 378 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 14,104 | &lt;b&gt;周期涨幅&lt;/b&gt;: 378 stars today&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>BerriAI/litellm (Python)</title>
       <link>https://github.com/BerriAI/litellm</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 65,719 | &lt;b&gt;周期涨幅&lt;/b&gt;: 80 stars today&lt;br&gt;&lt;br&gt;The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 65,763 | &lt;b&gt;周期涨幅&lt;/b&gt;: 80 stars today&lt;br&gt;&lt;br&gt;The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>alibaba/open-code-review (Go)</title>
       <link>https://github.com/alibaba/open-code-review</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 60,704 | &lt;b&gt;周期涨幅&lt;/b&gt;: 440 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 60,806 | &lt;b&gt;周期涨幅&lt;/b&gt;: 440 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>hacksider/Deep-Live-Cam (Python)</title>
       <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 101,693 | &lt;b&gt;周期涨幅&lt;/b&gt;: 447 stars today&lt;br&gt;&lt;br&gt;real time face swap and one-click video deepfake with only a single image</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 101,836 | &lt;b&gt;周期涨幅&lt;/b&gt;: 447 stars today&lt;br&gt;&lt;br&gt;real time face swap and one-click video deepfake with only a single image</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>f/prompts.chat (MDX)</title>
       <link>https://github.com/f/prompts.chat</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: MDX | &lt;b&gt;Star数&lt;/b&gt;: 180,881 | &lt;b&gt;周期涨幅&lt;/b&gt;: 146 stars today&lt;br&gt;&lt;br&gt;f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: MDX | &lt;b&gt;Star数&lt;/b&gt;: 181,046 | &lt;b&gt;周期涨幅&lt;/b&gt;: 146 stars today&lt;br&gt;&lt;br&gt;f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>kalil0321/reverse-api-engineer (Python)</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,567 | &lt;b&gt;周期涨幅&lt;/b&gt;: 851 stars today&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,835 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,391 stars today&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>stablyai/orca (TypeScript)</title>
       <link>https://github.com/stablyai/orca</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 210,227 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,015 stars today&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 210,578 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,015 stars today&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>earendil-works/pi (TypeScript)</title>
       <link>https://github.com/earendil-works/pi</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 129,260 | &lt;b&gt;周期涨幅&lt;/b&gt;: 424 stars today&lt;br&gt;&lt;br&gt;AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 129,362 | &lt;b&gt;周期涨幅&lt;/b&gt;: 424 stars today&lt;br&gt;&lt;br&gt;AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>NVIDIA/NOCA (Python)</title>
       <link>https://github.com/NVIDIA/NOCA</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,946 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,654 stars today&lt;br&gt;&lt;br&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 12,177 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,654 stars today&lt;br&gt;&lt;br&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>google/skills (Python)</title>
       <link>https://github.com/google/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 27,295 | &lt;b&gt;周期涨幅&lt;/b&gt;: 265 stars today&lt;br&gt;&lt;br&gt;Agent Skills for Google products and technologies</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 27,390 | &lt;b&gt;周期涨幅&lt;/b&gt;: 265 stars today&lt;br&gt;&lt;br&gt;Agent Skills for Google products and technologies</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>google-gemini/demolab (JavaScript)</title>
       <link>https://github.com/google-gemini/demolab</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 9,144 | &lt;b&gt;周期涨幅&lt;/b&gt;: 550 stars today&lt;br&gt;&lt;br&gt;Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 9,303 | &lt;b&gt;周期涨幅&lt;/b&gt;: 550 stars today&lt;br&gt;&lt;br&gt;Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill (Python)</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 169,501 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,267 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:10 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 169,845 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,267 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:27 +0000</pubDate>
     </item>
   </channel>
 </rss>

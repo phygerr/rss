@@ -7,114 +7,114 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:14:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:24:30 +0000</lastBuildDate>
     <item>
       <title>lemomo-ai/lemo-opuscar (JavaScript)</title>
       <link>https://github.com/lemomo-ai/lemo-opuscar</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 32,882 | &lt;b&gt;周期涨幅&lt;/b&gt;: 12,417 stars this month&lt;br&gt;&lt;br&gt;A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 32,948 | &lt;b&gt;周期涨幅&lt;/b&gt;: 12,417 stars this month&lt;br&gt;&lt;br&gt;A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>anthropics/skills (Python)</title>
       <link>https://github.com/anthropics/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 211,657 | &lt;b&gt;周期涨幅&lt;/b&gt;: 12,468 stars this month&lt;br&gt;&lt;br&gt;Public repository for Agent Skills</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 211,813 | &lt;b&gt;周期涨幅&lt;/b&gt;: 12,468 stars this month&lt;br&gt;&lt;br&gt;Public repository for Agent Skills</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>google-labs-code/stitch-skills (TypeScript)</title>
       <link>https://github.com/google-labs-code/stitch-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 18,909 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,836 stars this month&lt;br&gt;&lt;br&gt;A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 18,931 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,836 stars this month&lt;br&gt;&lt;br&gt;A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>pingdotgg/t3code (TypeScript)</title>
       <link>https://github.com/pingdotgg/t3code</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 110,585 | &lt;b&gt;周期涨幅&lt;/b&gt;: 37,026 stars this month&lt;br&gt;&lt;br&gt;The best way to control Claude Code, Codex and more from any computer or phone</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 110,859 | &lt;b&gt;周期涨幅&lt;/b&gt;: 37,026 stars this month&lt;br&gt;&lt;br&gt;The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>wondelai/skills (Python)</title>
       <link>https://github.com/wondelai/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 3,819 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,007 stars this month&lt;br&gt;&lt;br&gt;Wondel.ai Agent Skills — Business, Marketing, UX &amp; Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor &amp; other agentskills.io agents.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 3,843 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,007 stars this month&lt;br&gt;&lt;br&gt;Wondel.ai Agent Skills — Business, Marketing, UX &amp; Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor &amp; other agentskills.io agents.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>thesysdev/openui (TypeScript)</title>
       <link>https://github.com/thesysdev/openui</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 25,210 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,639 stars this month&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 25,265 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,639 stars this month&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>cursor/plugins (TypeScript)</title>
       <link>https://github.com/cursor/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 27,548 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,802 stars this month&lt;br&gt;&lt;br&gt;Cursor plugin specification and official plugins</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 27,566 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,802 stars this month&lt;br&gt;&lt;br&gt;Cursor plugin specification and official plugins</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>mksglu/context-mode (JavaScript)</title>
       <link>https://github.com/mksglu/context-mode</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 44,287 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,936 stars this month&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 44,316 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,936 stars this month&lt;br&gt;&lt;br&gt;Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>MengTo/Skills (HTML)</title>
       <link>https://github.com/MengTo/Skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 13,859 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,386 stars this month&lt;br&gt;&lt;br&gt;Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: HTML | &lt;b&gt;Star数&lt;/b&gt;: 13,883 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,386 stars this month&lt;br&gt;&lt;br&gt;Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>elementalsouls/Claude-BugHunter (Python)</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 40,717 | &lt;b&gt;周期涨幅&lt;/b&gt;: 22,094 stars this month&lt;br&gt;&lt;br&gt;A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 40,753 | &lt;b&gt;周期涨幅&lt;/b&gt;: 22,094 stars this month&lt;br&gt;&lt;br&gt;A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>google-gemini/gemini-skills (Python)</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 8,013 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,336 stars this month&lt;br&gt;&lt;br&gt;Skills for the Gemini API, SDK and model/agent interactions</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 8,040 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,336 stars this month&lt;br&gt;&lt;br&gt;Skills for the Gemini API, SDK and model/agent interactions</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>VoltAgent/awesome-design-md (多语言 / 其它)</title>
       <link>https://github.com/VoltAgent/awesome-design-md</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: 多语言 / 其它 | &lt;b&gt;Star数&lt;/b&gt;: 145,609 | &lt;b&gt;周期涨幅&lt;/b&gt;: 16,540 stars this month&lt;br&gt;&lt;br&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: 多语言 / 其它 | &lt;b&gt;Star数&lt;/b&gt;: 145,742 | &lt;b&gt;周期涨幅&lt;/b&gt;: 16,540 stars this month&lt;br&gt;&lt;br&gt;A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>mvanhorn/last30days-skill (Python)</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 87,299 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14,246 stars this month&lt;br&gt;&lt;br&gt;The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 87,336 | &lt;b&gt;周期涨幅&lt;/b&gt;: 14,246 stars this month&lt;br&gt;&lt;br&gt;The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>langbot-app/LangBot (Python)</title>
       <link>https://github.com/langbot-app/LangBot</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 26,882 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,733 stars this month&lt;br&gt;&lt;br&gt;AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 26,916 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,733 stars this month&lt;br&gt;&lt;br&gt;AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>stablyai/orca (TypeScript)</title>
       <link>https://github.com/stablyai/orca</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 210,227 | &lt;b&gt;周期涨幅&lt;/b&gt;: 74,100 stars this month&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 210,578 | &lt;b&gt;周期涨幅&lt;/b&gt;: 74,100 stars this month&lt;br&gt;&lt;br&gt;Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>openai/plugins (JavaScript)</title>
       <link>https://github.com/openai/plugins</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 13,037 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,867 stars this month&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 13,061 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,867 stars this month&lt;br&gt;&lt;br&gt;OpenAI Plugins</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>p-e-w/heretic (Python)</title>
       <link>https://github.com/p-e-w/heretic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 49,813 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,204 stars this month&lt;br&gt;&lt;br&gt;Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 49,832 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,204 stars this month&lt;br&gt;&lt;br&gt;Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
     <item>
       <title>BaaRai/ARTEX (Go)</title>
       <link>https://github.com/BaaRai/ARTEX</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 51,405 | &lt;b&gt;周期涨幅&lt;/b&gt;: 33,801 stars this month&lt;br&gt;&lt;br&gt;ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
-      <pubDate>Thu, 24 Dec 2026 16:14:12 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 51,573 | &lt;b&gt;周期涨幅&lt;/b&gt;: 33,801 stars this month&lt;br&gt;&lt;br&gt;ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+      <pubDate>Thu, 24 Dec 2026 21:24:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
