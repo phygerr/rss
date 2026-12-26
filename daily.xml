@@ -7,90 +7,90 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:24:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:09:10 +0000</lastBuildDate>
     <item>
-      <title>pingdotgg/t3code (TypeScript)</title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 112,636 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,281 stars today&lt;br&gt;&lt;br&gt;The best way to control Claude Code, Codex and more from any computer or phone</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
+      <title>opendatalab/MinerU (Python)</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 85,954 | &lt;b&gt;周期涨幅&lt;/b&gt;: 51 stars today&lt;br&gt;&lt;br&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
     </item>
     <item>
-      <title>0x0funky/agent-sprite-forge (Python)</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,593 | &lt;b&gt;周期涨幅&lt;/b&gt;: 142 stars today&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
+      <title>RxinnotRstar/Rxinns-video-museum (JavaScript)</title>
+      <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 6,166 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,526 stars today&lt;br&gt;&lt;br&gt;收录某些奇怪的视频。</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
     </item>
     <item>
-      <title>BerriAI/litellm (Python)</title>
-      <link>https://github.com/BerriAI/litellm</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 66,121 | &lt;b&gt;周期涨幅&lt;/b&gt;: 271 stars today&lt;br&gt;&lt;br&gt;The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
+      <title>meta/astryx (TypeScript)</title>
+      <link>https://github.com/meta/astryx</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 37,689 | &lt;b&gt;周期涨幅&lt;/b&gt;: 271 stars today&lt;br&gt;&lt;br&gt;An open source design system that's fully customizable and agent ready</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
     </item>
     <item>
-      <title>thesysdev/openui (TypeScript)</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 26,279 | &lt;b&gt;周期涨幅&lt;/b&gt;: 354 stars today&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
+      <title>sergebulaev/linkedin-skills (Python)</title>
+      <link>https://github.com/sergebulaev/linkedin-skills</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,013 | &lt;b&gt;周期涨幅&lt;/b&gt;: 33 stars today&lt;br&gt;&lt;br&gt;Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
     </item>
     <item>
-      <title>armanlife/arman-vpn-client (Go)</title>
-      <link>https://github.com/armanlife/arman-vpn-client</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 2,636 | &lt;b&gt;周期涨幅&lt;/b&gt;: 340 stars today&lt;br&gt;&lt;br&gt;Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>pydantic/monty (Rust)</title>
-      <link>https://github.com/pydantic/monty</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 10,330 | &lt;b&gt;周期涨幅&lt;/b&gt;: 294 stars today&lt;br&gt;&lt;br&gt;A secure Python sandbox, written in Rust, for code written by AI.</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>ccch1mneyyy/dsh-TUI (TypeScript)</title>
-      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 9,756 | &lt;b&gt;周期涨幅&lt;/b&gt;: 83 stars today&lt;br&gt;&lt;br&gt;DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gamer92000/echo-dot-assist (C)</title>
-      <link>https://github.com/Gamer92000/echo-dot-assist</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C | &lt;b&gt;Star数&lt;/b&gt;: 3,868 | &lt;b&gt;周期涨幅&lt;/b&gt;: 281 stars today&lt;br&gt;&lt;br&gt;Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>kalil0321/reverse-api-engineer (Python)</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,943 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,504 stars today&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>nextlevelbuilder/ui-ux-pro-max-skill (Python)</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 172,126 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,962 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>mlflow/mlflow (Python)</title>
-      <link>https://github.com/mlflow/mlflow</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 30,423 | &lt;b&gt;周期涨幅&lt;/b&gt;: 69 stars today&lt;br&gt;&lt;br&gt;The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>alibaba/open-code-review (Go)</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 61,404 | &lt;b&gt;周期涨幅&lt;/b&gt;: 469 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
+      <title>future-agi/future-agi (Python)</title>
+      <link>https://github.com/future-agi/future-agi</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 6,240 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,180 stars today&lt;br&gt;&lt;br&gt;Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
     </item>
     <item>
       <title>google-gemini/demolab (JavaScript)</title>
       <link>https://github.com/google-gemini/demolab</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 10,382 | &lt;b&gt;周期涨幅&lt;/b&gt;: 870 stars today&lt;br&gt;&lt;br&gt;Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 10,597 | &lt;b&gt;周期涨幅&lt;/b&gt;: 736 stars today&lt;br&gt;&lt;br&gt;Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
     </item>
     <item>
-      <title>ccch1mneyyy/dsh-Go (Dart)</title>
-      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Dart | &lt;b&gt;Star数&lt;/b&gt;: 78,579 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,375 stars today&lt;br&gt;&lt;br&gt;dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
-      <pubDate>Sat, 26 Dec 2026 08:24:03 +0000</pubDate>
+      <title>alibaba/open-code-review (Go)</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 61,633 | &lt;b&gt;周期涨幅&lt;/b&gt;: 437 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>thesysdev/openui (TypeScript)</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 26,493 | &lt;b&gt;周期涨幅&lt;/b&gt;: 910 stars today&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>anthropics/claude-code-action (TypeScript)</title>
+      <link>https://github.com/anthropics/claude-code-action</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 10,901 | &lt;b&gt;周期涨幅&lt;/b&gt;: 251 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>kalil0321/reverse-api-engineer (Python)</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 12,355 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,377 stars today&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>google/or-tools (C++)</title>
+      <link>https://github.com/google/or-tools</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 15,087 | &lt;b&gt;周期涨幅&lt;/b&gt;: 127 stars today&lt;br&gt;&lt;br&gt;Google's Operations Research tools:</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill (Python)</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 172,537 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,280 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>0x0funky/agent-sprite-forge (Python)</title>
+      <link>https://github.com/0x0funky/agent-sprite-forge</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,799 | &lt;b&gt;周期涨幅&lt;/b&gt;: 519 stars today&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thysrael/Horizon (Python)</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 19,035 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,295 stars today&lt;br&gt;&lt;br&gt;📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
+      <pubDate>Sat, 26 Dec 2026 15:09:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
