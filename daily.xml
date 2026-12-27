@@ -7,96 +7,96 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:47:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:57:26 +0000</lastBuildDate>
     <item>
       <title>agegr/pi-web (TypeScript)</title>
       <link>https://github.com/agegr/pi-web</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 9,331 | &lt;b&gt;周期涨幅&lt;/b&gt;: 157 stars today&lt;br&gt;&lt;br&gt;Web UI for the pi coding agent</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 9,414 | &lt;b&gt;周期涨幅&lt;/b&gt;: 157 stars today&lt;br&gt;&lt;br&gt;Web UI for the pi coding agent</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>opendatalab/MinerU (Python)</title>
       <link>https://github.com/opendatalab/MinerU</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 86,406 | &lt;b&gt;周期涨幅&lt;/b&gt;: 71 stars today&lt;br&gt;&lt;br&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 86,657 | &lt;b&gt;周期涨幅&lt;/b&gt;: 71 stars today&lt;br&gt;&lt;br&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>RxinnotRstar/Rxinns-video-museum (JavaScript)</title>
       <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 6,355 | &lt;b&gt;周期涨幅&lt;/b&gt;: 930 stars today&lt;br&gt;&lt;br&gt;收录某些奇怪的视频。</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 6,564 | &lt;b&gt;周期涨幅&lt;/b&gt;: 930 stars today&lt;br&gt;&lt;br&gt;收录某些奇怪的视频。</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>meta/astryx (TypeScript)</title>
       <link>https://github.com/meta/astryx</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 37,867 | &lt;b&gt;周期涨幅&lt;/b&gt;: 183 stars today&lt;br&gt;&lt;br&gt;An open source design system that's fully customizable and agent ready</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 37,978 | &lt;b&gt;周期涨幅&lt;/b&gt;: 183 stars today&lt;br&gt;&lt;br&gt;An open source design system that's fully customizable and agent ready</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>sergebulaev/linkedin-skills (Python)</title>
       <link>https://github.com/sergebulaev/linkedin-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,332 | &lt;b&gt;周期涨幅&lt;/b&gt;: 71 stars today&lt;br&gt;&lt;br&gt;Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 7,521 | &lt;b&gt;周期涨幅&lt;/b&gt;: 71 stars today&lt;br&gt;&lt;br&gt;Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>future-agi/future-agi (Python)</title>
       <link>https://github.com/future-agi/future-agi</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 6,522 | &lt;b&gt;周期涨幅&lt;/b&gt;: 906 stars today&lt;br&gt;&lt;br&gt;Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 6,745 | &lt;b&gt;周期涨幅&lt;/b&gt;: 906 stars today&lt;br&gt;&lt;br&gt;Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>google-gemini/demolab (JavaScript)</title>
       <link>https://github.com/google-gemini/demolab</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 10,816 | &lt;b&gt;周期涨幅&lt;/b&gt;: 740 stars today&lt;br&gt;&lt;br&gt;Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 10,967 | &lt;b&gt;周期涨幅&lt;/b&gt;: 740 stars today&lt;br&gt;&lt;br&gt;Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>alibaba/open-code-review (Go)</title>
       <link>https://github.com/alibaba/open-code-review</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 61,938 | &lt;b&gt;周期涨幅&lt;/b&gt;: 433 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 62,063 | &lt;b&gt;周期涨幅&lt;/b&gt;: 433 stars today&lt;br&gt;&lt;br&gt;Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>thesysdev/openui (TypeScript)</title>
       <link>https://github.com/thesysdev/openui</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 26,873 | &lt;b&gt;周期涨幅&lt;/b&gt;: 938 stars today&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 27,116 | &lt;b&gt;周期涨幅&lt;/b&gt;: 938 stars today&lt;br&gt;&lt;br&gt;The Open Standard for Generative UI</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>anthropics/claude-code-action (TypeScript)</title>
       <link>https://github.com/anthropics/claude-code-action</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 11,040 | &lt;b&gt;周期涨幅&lt;/b&gt;: 253 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 11,134 | &lt;b&gt;周期涨幅&lt;/b&gt;: 253 stars today&lt;br&gt;&lt;br&gt;暂无描述</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>kalil0321/reverse-api-engineer (Python)</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 13,016 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,380 stars today&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 13,441 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,380 stars today&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>google/or-tools (C++)</title>
       <link>https://github.com/google/or-tools</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 15,376 | &lt;b&gt;周期涨幅&lt;/b&gt;: 207 stars today&lt;br&gt;&lt;br&gt;Google's Operations Research tools:</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 15,596 | &lt;b&gt;周期涨幅&lt;/b&gt;: 207 stars today&lt;br&gt;&lt;br&gt;Google's Operations Research tools:</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill (Python)</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 173,083 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,299 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 173,450 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,299 stars today&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>0x0funky/agent-sprite-forge (Python)</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 8,105 | &lt;b&gt;周期涨幅&lt;/b&gt;: 512 stars today&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 8,381 | &lt;b&gt;周期涨幅&lt;/b&gt;: 512 stars today&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
     <item>
       <title>Thysrael/Horizon (Python)</title>
       <link>https://github.com/Thysrael/Horizon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 19,723 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,276 stars today&lt;br&gt;&lt;br&gt;📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
-      <pubDate>Sun, 27 Dec 2026 02:47:42 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 20,156 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,276 stars today&lt;br&gt;&lt;br&gt;📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
+      <pubDate>Sun, 27 Dec 2026 09:57:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
