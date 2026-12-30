@@ -7,114 +7,114 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:28:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:30:13 +0000</lastBuildDate>
     <item>
       <title>opendatalab/MinerU (Python)</title>
       <link>https://github.com/opendatalab/MinerU</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 89,049 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,455 stars this week&lt;br&gt;&lt;br&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 89,200 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,455 stars this week&lt;br&gt;&lt;br&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>google/or-tools (C++)</title>
       <link>https://github.com/google/or-tools</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 16,899 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,132 stars this week&lt;br&gt;&lt;br&gt;Google's Operations Research tools:</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C++ | &lt;b&gt;Star数&lt;/b&gt;: 16,943 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,132 stars this week&lt;br&gt;&lt;br&gt;Google's Operations Research tools:</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>anthropics/sandbox-runtime (TypeScript)</title>
       <link>https://github.com/anthropics/sandbox-runtime</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 8,747 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,075 stars this week&lt;br&gt;&lt;br&gt;A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 8,789 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,075 stars this week&lt;br&gt;&lt;br&gt;A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>BitterSecurity/Decepticon (Python)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 30,438 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,201 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 31,014 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,201 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>HKUDS/Vibe-Trading (Python)</title>
       <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 44,862 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,686 stars this week&lt;br&gt;&lt;br&gt;"Vibe-Trading: Your Personal Trading Agent"</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 44,929 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,686 stars this week&lt;br&gt;&lt;br&gt;"Vibe-Trading: Your Personal Trading Agent"</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>sergebulaev/linkedin-skills (Python)</title>
       <link>https://github.com/sergebulaev/linkedin-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,413 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,594 stars this week&lt;br&gt;&lt;br&gt;Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,483 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,594 stars this week&lt;br&gt;&lt;br&gt;Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>Gamer92000/echo-dot-assist (C)</title>
       <link>https://github.com/Gamer92000/echo-dot-assist</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C | &lt;b&gt;Star数&lt;/b&gt;: 4,560 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,641 stars this week&lt;br&gt;&lt;br&gt;Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C | &lt;b&gt;Star数&lt;/b&gt;: 4,593 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,641 stars this week&lt;br&gt;&lt;br&gt;Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>Panniantong/Agent-Reach (Python)</title>
       <link>https://github.com/Panniantong/Agent-Reach</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 130,306 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,938 stars this week&lt;br&gt;&lt;br&gt;Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 130,804 | &lt;b&gt;周期涨幅&lt;/b&gt;: 6,938 stars this week&lt;br&gt;&lt;br&gt;Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>fastrepl/anarlog (Rust)</title>
       <link>https://github.com/fastrepl/anarlog</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 15,352 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,379 stars this week&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 15,400 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,379 stars this week&lt;br&gt;&lt;br&gt;Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>mlflow/mlflow (Python)</title>
       <link>https://github.com/mlflow/mlflow</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 30,861 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,505 stars this week&lt;br&gt;&lt;br&gt;The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 30,898 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,505 stars this week&lt;br&gt;&lt;br&gt;The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill (Python)</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 175,809 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,920 stars this week&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 176,108 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,920 stars this week&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>google/GNM (Python)</title>
       <link>https://github.com/google/GNM</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,397 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,589 stars this week&lt;br&gt;&lt;br&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 11,506 | &lt;b&gt;周期涨幅&lt;/b&gt;: 3,589 stars this week&lt;br&gt;&lt;br&gt;An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>Leonxlnx/cinetic (TypeScript)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 15,788 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,743 stars this week&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 16,009 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,743 stars this week&lt;br&gt;&lt;br&gt;Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>hacksider/Deep-Live-Cam (Python)</title>
       <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 103,246 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,906 stars this week&lt;br&gt;&lt;br&gt;real time face swap and one-click video deepfake with only a single image</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 103,377 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,906 stars this week&lt;br&gt;&lt;br&gt;real time face swap and one-click video deepfake with only a single image</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>0x0funky/agent-sprite-forge (Python)</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 13,092 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,225 stars this week&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 13,917 | &lt;b&gt;周期涨幅&lt;/b&gt;: 5,225 stars this week&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>kalil0321/reverse-api-engineer (Python)</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 15,416 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,120 stars this week&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 15,625 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,120 stars this week&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>NVIDIA/NOCA (Python)</title>
       <link>https://github.com/NVIDIA/NOCA</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 14,517 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,007 stars this week&lt;br&gt;&lt;br&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 14,702 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,007 stars this week&lt;br&gt;&lt;br&gt;NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
     <item>
       <title>Thysrael/Horizon (Python)</title>
       <link>https://github.com/Thysrael/Horizon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 23,823 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,285 stars this week&lt;br&gt;&lt;br&gt;📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:44 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 24,228 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,285 stars this week&lt;br&gt;&lt;br&gt;📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:13 +0000</pubDate>
     </item>
   </channel>
 </rss>

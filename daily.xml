@@ -7,72 +7,72 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:28:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:30:12 +0000</lastBuildDate>
     <item>
       <title>NousResearch/hermes-agent (Python)</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 277,530 | &lt;b&gt;周期涨幅&lt;/b&gt;: 390 stars today&lt;br&gt;&lt;br&gt;The agent that grows with you</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 277,767 | &lt;b&gt;周期涨幅&lt;/b&gt;: 390 stars today&lt;br&gt;&lt;br&gt;The agent that grows with you</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>HeyPuter/everything (JavaScript)</title>
       <link>https://github.com/HeyPuter/everything</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 17,560 | &lt;b&gt;周期涨幅&lt;/b&gt;: 692 stars today&lt;br&gt;&lt;br&gt;We're rebuilding and open-sourcing the world’s software from scratch.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: JavaScript | &lt;b&gt;Star数&lt;/b&gt;: 18,255 | &lt;b&gt;周期涨幅&lt;/b&gt;: 692 stars today&lt;br&gt;&lt;br&gt;We're rebuilding and open-sourcing the world’s software from scratch.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>pbakaus/impeccable (Rust)</title>
       <link>https://github.com/pbakaus/impeccable</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 133,048 | &lt;b&gt;周期涨幅&lt;/b&gt;: 561 stars today&lt;br&gt;&lt;br&gt;The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 133,349 | &lt;b&gt;周期涨幅&lt;/b&gt;: 561 stars today&lt;br&gt;&lt;br&gt;The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>mattpocock/skills (Shell)</title>
       <link>https://github.com/mattpocock/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 360,848 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,134 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 361,418 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,134 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>Panniantong/Agent-Reach (Python)</title>
       <link>https://github.com/Panniantong/Agent-Reach</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 130,306 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,676 stars today&lt;br&gt;&lt;br&gt;Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 130,804 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,676 stars today&lt;br&gt;&lt;br&gt;Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>infiniflow/ragflow (Go)</title>
       <link>https://github.com/infiniflow/ragflow</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 96,689 | &lt;b&gt;周期涨幅&lt;/b&gt;: 280 stars today&lt;br&gt;&lt;br&gt;RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 96,904 | &lt;b&gt;周期涨幅&lt;/b&gt;: 280 stars today&lt;br&gt;&lt;br&gt;RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>shinyobjectz/raea (TypeScript)</title>
       <link>https://github.com/shinyobjectz/raea</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 7,851 | &lt;b&gt;周期涨幅&lt;/b&gt;: 295 stars today&lt;br&gt;&lt;br&gt;Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 8,434 | &lt;b&gt;周期涨幅&lt;/b&gt;: 295 stars today&lt;br&gt;&lt;br&gt;Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>thisnick/agent-wechat (Rust)</title>
       <link>https://github.com/thisnick/agent-wechat</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 5,163 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,877 stars today&lt;br&gt;&lt;br&gt;Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 5,581 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,877 stars today&lt;br&gt;&lt;br&gt;Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>Thysrael/Horizon (Python)</title>
       <link>https://github.com/Thysrael/Horizon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 23,823 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,197 stars today&lt;br&gt;&lt;br&gt;📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 24,228 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,197 stars today&lt;br&gt;&lt;br&gt;📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>BitterSecurity/Decepticon (Python)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 30,438 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,508 stars today&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 31,014 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,508 stars today&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
     <item>
       <title>0x0funky/agent-sprite-forge (Python)</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 13,092 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,086 stars today&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
-      <pubDate>Wed, 30 Dec 2026 01:28:43 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 13,917 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,086 stars today&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
