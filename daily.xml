@@ -7,72 +7,72 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:31:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:08:03 +0000</lastBuildDate>
     <item>
       <title>OpenBMB/MiniCPM-o (Python)</title>
       <link>https://github.com/OpenBMB/MiniCPM-o</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 27,966 | &lt;b&gt;周期涨幅&lt;/b&gt;: 208 stars today&lt;br&gt;&lt;br&gt;See, listen, and speak while thinking and acting.</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 28,033 | &lt;b&gt;周期涨幅&lt;/b&gt;: 213 stars today&lt;br&gt;&lt;br&gt;See, listen, and speak while thinking and acting.</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>physicsdolphin/nv-uefi-unlocker (Rust)</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 7,481 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,777 stars today&lt;br&gt;&lt;br&gt;UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Rust | &lt;b&gt;Star数&lt;/b&gt;: 7,755 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,774 stars today&lt;br&gt;&lt;br&gt;UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>bytedance/deer-flow (Python)</title>
       <link>https://github.com/bytedance/deer-flow</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 88,160 | &lt;b&gt;周期涨幅&lt;/b&gt;: 403 stars today&lt;br&gt;&lt;br&gt;An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 88,268 | &lt;b&gt;周期涨幅&lt;/b&gt;: 376 stars today&lt;br&gt;&lt;br&gt;An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>hatchet-dev/hatchet (Go)</title>
       <link>https://github.com/hatchet-dev/hatchet</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 8,684 | &lt;b&gt;周期涨幅&lt;/b&gt;: 22 stars today&lt;br&gt;&lt;br&gt;🪓 An orchestration engine for background tasks, AI agents, and durable workflows</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Go | &lt;b&gt;Star数&lt;/b&gt;: 8,750 | &lt;b&gt;周期涨幅&lt;/b&gt;: 35 stars today&lt;br&gt;&lt;br&gt;🪓 An orchestration engine for background tasks, AI agents, and durable workflows</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>shinyobjectz/raea (TypeScript)</title>
       <link>https://github.com/shinyobjectz/raea</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 9,287 | &lt;b&gt;周期涨幅&lt;/b&gt;: 430 stars today&lt;br&gt;&lt;br&gt;Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 9,546 | &lt;b&gt;周期涨幅&lt;/b&gt;: 318 stars today&lt;br&gt;&lt;br&gt;Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>firecrawl/firecrawl (TypeScript)</title>
       <link>https://github.com/firecrawl/firecrawl</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 227,166 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,192 stars today&lt;br&gt;&lt;br&gt;Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 227,345 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,189 stars today&lt;br&gt;&lt;br&gt;Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>soxoj/maigret (Python)</title>
       <link>https://github.com/soxoj/maigret</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 42,783 | &lt;b&gt;周期涨幅&lt;/b&gt;: 134 stars today&lt;br&gt;&lt;br&gt;🕵️‍♂️ Collect a dossier on a person by username from 30K websites</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 42,922 | &lt;b&gt;周期涨幅&lt;/b&gt;: 152 stars today&lt;br&gt;&lt;br&gt;🕵️‍♂️ Collect a dossier on a person by username from 30K websites</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>opendatalab/MinerU (Python)</title>
       <link>https://github.com/opendatalab/MinerU</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 90,407 | &lt;b&gt;周期涨幅&lt;/b&gt;: 971 stars today&lt;br&gt;&lt;br&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 90,568 | &lt;b&gt;周期涨幅&lt;/b&gt;: 968 stars today&lt;br&gt;&lt;br&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>KeygraphHQ/shannon (TypeScript)</title>
       <link>https://github.com/KeygraphHQ/shannon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 55,891 | &lt;b&gt;周期涨幅&lt;/b&gt;: 178 stars today&lt;br&gt;&lt;br&gt;Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 55,991 | &lt;b&gt;周期涨幅&lt;/b&gt;: 207 stars today&lt;br&gt;&lt;br&gt;Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>mattpocock/skills (Shell)</title>
       <link>https://github.com/mattpocock/skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 363,423 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,482 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Shell | &lt;b&gt;Star数&lt;/b&gt;: 363,585 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,489 stars today&lt;br&gt;&lt;br&gt;Skills for Real Engineers. Straight from my .agents directory.</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
     <item>
       <title>0x0funky/agent-sprite-forge (Python)</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 15,775 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,251 stars today&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
-      <pubDate>Thu, 31 Dec 2026 18:31:03 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 15,925 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,260 stars today&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+      <pubDate>Fri, 01 Jan 2027 00:08:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
