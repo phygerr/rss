@@ -7,90 +7,90 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:10:13 +0000</lastBuildDate>
     <item>
       <title>NVIDIA/warp (Python)</title>
       <link>https://github.com/NVIDIA/warp</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,044 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,529 stars this week&lt;br&gt;&lt;br&gt;A Python framework for GPU-accelerated simulation, robotics, and machine learning.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,071 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,529 stars this week&lt;br&gt;&lt;br&gt;A Python framework for GPU-accelerated simulation, robotics, and machine learning.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>Gamer92000/echo-dot-assist (C)</title>
       <link>https://github.com/Gamer92000/echo-dot-assist</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: C | &lt;b&gt;Star数&lt;/b&gt;: 4,888 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,532 stars this week&lt;br&gt;&lt;br&gt;Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: C | &lt;b&gt;Star数&lt;/b&gt;: 4,931 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,532 stars this week&lt;br&gt;&lt;br&gt;Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>bytedance/deer-flow (Python)</title>
       <link>https://github.com/bytedance/deer-flow</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 88,539 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,368 stars this week&lt;br&gt;&lt;br&gt;An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 88,590 | &lt;b&gt;周期涨幅&lt;/b&gt;: 1,368 stars this week&lt;br&gt;&lt;br&gt;An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>OpenBMB/VoxCPM (Python)</title>
       <link>https://github.com/OpenBMB/VoxCPM</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 47,206 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,554 stars this week&lt;br&gt;&lt;br&gt;VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 47,249 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,554 stars this week&lt;br&gt;&lt;br&gt;VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>sergebulaev/linkedin-skills (Python)</title>
       <link>https://github.com/sergebulaev/linkedin-skills</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,888 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,947 stars this week&lt;br&gt;&lt;br&gt;Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 9,950 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,947 stars this week&lt;br&gt;&lt;br&gt;Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>shinyobjectz/raea (TypeScript)</title>
       <link>https://github.com/shinyobjectz/raea</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 10,149 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,488 stars this week&lt;br&gt;&lt;br&gt;Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 10,261 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,488 stars this week&lt;br&gt;&lt;br&gt;Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill (Python)</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 177,766 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,164 stars this week&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 177,929 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,164 stars this week&lt;br&gt;&lt;br&gt;An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>anhao/ai-pose-gallery-zh (TypeScript)</title>
       <link>https://github.com/anhao/ai-pose-gallery-zh</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 13,940 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,643 stars this week&lt;br&gt;&lt;br&gt;Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: TypeScript | &lt;b&gt;Star数&lt;/b&gt;: 13,994 | &lt;b&gt;周期涨幅&lt;/b&gt;: 2,643 stars this week&lt;br&gt;&lt;br&gt;Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>Panniantong/Agent-Reach (Python)</title>
       <link>https://github.com/Panniantong/Agent-Reach</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 132,058 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,475 stars this week&lt;br&gt;&lt;br&gt;Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 132,167 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,475 stars this week&lt;br&gt;&lt;br&gt;Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>BitterSecurity/Decepticon (Python)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 33,746 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,499 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 34,100 | &lt;b&gt;周期涨幅&lt;/b&gt;: 9,499 stars this week&lt;br&gt;&lt;br&gt;Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>kalil0321/reverse-api-engineer (Python)</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 17,972 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,424 stars this week&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 18,266 | &lt;b&gt;周期涨幅&lt;/b&gt;: 7,424 stars this week&lt;br&gt;&lt;br&gt;Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>opendatalab/MinerU (Python)</title>
       <link>https://github.com/opendatalab/MinerU</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 90,933 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,706 stars this week&lt;br&gt;&lt;br&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 90,991 | &lt;b&gt;周期涨幅&lt;/b&gt;: 4,706 stars this week&lt;br&gt;&lt;br&gt;Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>Thysrael/Horizon (Python)</title>
       <link>https://github.com/Thysrael/Horizon</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 25,185 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,402 stars this week&lt;br&gt;&lt;br&gt;📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 25,259 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,402 stars this week&lt;br&gt;&lt;br&gt;📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
     <item>
       <title>0x0funky/agent-sprite-forge (Python)</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 16,504 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,531 stars this week&lt;br&gt;&lt;br&gt;Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
-      <pubDate>Fri, 01 Jan 2027 16:00:16 +0000</pubDate>
+      <description>&lt;b&gt;开发语言&lt;/b&gt;: Python | &lt;b&gt;Star数&lt;/b&gt;: 16,662 | &lt;b&gt;周期涨幅&lt;/b&gt;: 8,531 stars this week&lt;br&gt;&lt;br&gt;Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.</description>
+      <pubDate>Fri, 01 Jan 2027 22:10:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
